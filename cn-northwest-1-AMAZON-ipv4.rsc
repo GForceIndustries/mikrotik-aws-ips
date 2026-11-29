@@ -1,4 +1,4 @@
-# Generated on Sat Nov 28 14:27:22 2026 UTC
+# Generated on Sun Nov 29 14:29:06 2026 UTC
 /ip firewall address-list
 add list=cn-northwest-1-AMAZON-ipv4 address=52.82.169.16/28
 add list=cn-northwest-1-AMAZON-ipv4 address=52.82.169.0/28

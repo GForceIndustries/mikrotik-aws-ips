@@ -1,4 +1,4 @@
-# Generated on Sat Nov 28 14:27:22 2026 UTC
+# Generated on Sun Nov 29 14:29:06 2026 UTC
 /ip firewall address-list
 add list=cn-north-1-EBS-ipv4 address=140.179.58.88/29
 add list=cn-north-1-EBS-ipv4 address=140.179.79.244/30

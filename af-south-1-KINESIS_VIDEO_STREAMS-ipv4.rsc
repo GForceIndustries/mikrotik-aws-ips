@@ -1,4 +1,4 @@
-# Generated on Sat Nov 28 14:27:22 2026 UTC
+# Generated on Sun Nov 29 14:29:06 2026 UTC
 /ip firewall address-list
 add list=af-south-1-KINESIS_VIDEO_STREAMS-ipv4 address=13.247.76.100/30
 add list=af-south-1-KINESIS_VIDEO_STREAMS-ipv4 address=13.247.76.96/31
