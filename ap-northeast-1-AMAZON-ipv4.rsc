@@ -1,4 +1,4 @@
-# Generated on Sun Nov 29 14:29:06 2026 UTC
+# Generated on Mon Nov 30 17:18:44 2026 UTC
 /ip firewall address-list
 add list=ap-northeast-1-AMAZON-ipv4 address=66.36.6.0/24
 add list=ap-northeast-1-AMAZON-ipv4 address=69.107.12.24/29

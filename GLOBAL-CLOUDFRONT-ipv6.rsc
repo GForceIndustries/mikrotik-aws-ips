@@ -1,4 +1,4 @@
-# Generated on Sun Nov 29 14:29:06 2026 UTC
+# Generated on Mon Nov 30 17:18:44 2026 UTC
 /ipv6 firewall address-list
 add list=GLOBAL-CLOUDFRONT-ipv6 address=2600:9000:3000::/36
 add list=GLOBAL-CLOUDFRONT-ipv6 address=2600:9000:f600::/39

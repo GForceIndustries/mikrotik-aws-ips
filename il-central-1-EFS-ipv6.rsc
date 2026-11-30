@@ -1,4 +1,4 @@
-# Generated on Sun Nov 29 14:29:06 2026 UTC
+# Generated on Mon Nov 30 17:18:44 2026 UTC
 /ipv6 firewall address-list
 add list=il-central-1-EFS-ipv6 address=2a05:d025:4c1:4700::/56
 add list=il-central-1-EFS-ipv6 address=2a05:d025:9d2:eb00::/56
