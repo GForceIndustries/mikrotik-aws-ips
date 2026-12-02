@@ -1,4 +1,4 @@
-# Generated on Mon Nov 30 17:18:44 2026 UTC
+# Generated on Wed Dec  2 00:10:58 2026 UTC
 /ip firewall address-list
 add list=ap-northeast-2-AMAZON_APPFLOW-ipv4 address=3.34.89.192/30
 add list=ap-northeast-2-AMAZON_APPFLOW-ipv4 address=3.34.89.196/30

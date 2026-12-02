@@ -1,4 +1,4 @@
-# Generated on Mon Nov 30 17:18:44 2026 UTC
+# Generated on Wed Dec  2 00:10:58 2026 UTC
 /ip firewall address-list
 add list=me-central-1-ROUTE53_RESOLVER-ipv4 address=3.28.63.128/26
 add list=me-central-1-ROUTE53_RESOLVER-ipv4 address=3.28.63.192/26

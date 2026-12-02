@@ -1,4 +1,4 @@
-# Generated on Mon Nov 30 17:18:44 2026 UTC
+# Generated on Wed Dec  2 00:10:58 2026 UTC
 /ip firewall address-list
 add list=us-west-2-ROUTE53_HEALTHCHECKS-ipv4 address=54.244.52.192/26
 add list=us-west-2-ROUTE53_HEALTHCHECKS-ipv4 address=54.245.168.0/26

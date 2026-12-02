@@ -1,4 +1,4 @@
-# Generated on Mon Nov 30 17:18:44 2026 UTC
+# Generated on Wed Dec  2 00:10:58 2026 UTC
 /ip firewall address-list
 add list=ap-southeast-1-AMAZON_APPFLOW-ipv4 address=18.141.238.68/30
 add list=ap-southeast-1-AMAZON_APPFLOW-ipv4 address=18.141.66.248/30

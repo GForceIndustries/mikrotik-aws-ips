@@ -1,4 +1,4 @@
-# Generated on Mon Nov 30 17:18:44 2026 UTC
+# Generated on Wed Dec  2 00:10:58 2026 UTC
 /ip firewall address-list
 add list=eu-central-2-DYNAMODB-ipv4 address=13.248.68.0/24
 add list=eu-central-2-DYNAMODB-ipv4 address=35.71.121.0/24
