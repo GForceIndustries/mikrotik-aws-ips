@@ -1,5 +1,6 @@
-# Generated on Wed Dec  2 00:10:58 2026 UTC
+# Generated on Thu Dec  3 05:27:58 2026 UTC
 /ip firewall address-list
+add list=us-west-2-CODEBUILD-ipv4 address=18.98.52.0/25
 add list=us-west-2-CODEBUILD-ipv4 address=35.82.136.192/29
 add list=us-west-2-CODEBUILD-ipv4 address=35.83.248.40/29
 add list=us-west-2-CODEBUILD-ipv4 address=44.242.161.24/29

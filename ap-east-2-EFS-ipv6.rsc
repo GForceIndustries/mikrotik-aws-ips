@@ -1,4 +1,4 @@
-# Generated on Wed Dec  2 00:10:58 2026 UTC
+# Generated on Thu Dec  3 05:27:58 2026 UTC
 /ipv6 firewall address-list
 add list=ap-east-2-EFS-ipv6 address=2406:da1c:80d4:8600::/56
 add list=ap-east-2-EFS-ipv6 address=2406:da1c:80f0:7500::/56

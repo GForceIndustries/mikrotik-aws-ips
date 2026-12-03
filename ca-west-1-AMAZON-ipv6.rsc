@@ -1,4 +1,4 @@
-# Generated on Wed Dec  2 00:10:58 2026 UTC
+# Generated on Thu Dec  3 05:27:58 2026 UTC
 /ipv6 firewall address-list
 add list=ca-west-1-AMAZON-ipv6 address=2600:1feb:a400::/40
 add list=ca-west-1-AMAZON-ipv6 address=2600:1f62:a400::/40

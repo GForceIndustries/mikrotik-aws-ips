@@ -1,4 +1,4 @@
-# Generated on Wed Dec  2 00:10:58 2026 UTC
+# Generated on Thu Dec  3 05:27:58 2026 UTC
 /ip firewall address-list
 add list=ap-northeast-2-EC2-ipv4 address=3.5.140.0/22
 add list=ap-northeast-2-EC2-ipv4 address=3.2.75.0/24

@@ -1,4 +1,4 @@
-# Generated on Wed Dec  2 00:10:58 2026 UTC
+# Generated on Thu Dec  3 05:27:58 2026 UTC
 /ipv6 firewall address-list
 add list=us-west-2-EFS-ipv6 address=2600:1f14:139d:3000::/56
 add list=us-west-2-EFS-ipv6 address=2600:1f14:1d67:ef00::/56

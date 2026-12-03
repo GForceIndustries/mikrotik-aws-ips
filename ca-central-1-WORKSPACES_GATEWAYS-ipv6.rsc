@@ -1,4 +1,4 @@
-# Generated on Wed Dec  2 00:10:58 2026 UTC
+# Generated on Thu Dec  3 05:27:58 2026 UTC
 /ipv6 firewall address-list
 add list=ca-central-1-WORKSPACES_GATEWAYS-ipv6 address=2600:1f32:1000::/40
 add list=ca-central-1-WORKSPACES_GATEWAYS-ipv6 address=2600:1f21:8::/48
