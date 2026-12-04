@@ -1,4 +1,4 @@
-# Generated on Thu Dec  3 05:27:58 2026 UTC
+# Generated on Fri Dec  4 06:15:20 2026 UTC
 /ipv6 firewall address-list
 add list=us-east-1-EC2-ipv6 address=2600:1f6a:c800::/46
 add list=us-east-1-EC2-ipv6 address=2600:f0f0:2::/48
@@ -184,9 +184,11 @@ add list=us-east-1-EC2-ipv6 address=2600:f0f0:e0f::/48
 add list=us-east-1-EC2-ipv6 address=2600:f0f0:0:214::/62
 add list=us-east-1-EC2-ipv6 address=2620:107:3002::/64
 add list=us-east-1-EC2-ipv6 address=2600:1f25:8000::/36
+add list=us-east-1-EC2-ipv6 address=2600:f0fb:c807::/48
 add list=us-east-1-EC2-ipv6 address=2600:f0fb:c007::/48
 add list=us-east-1-EC2-ipv6 address=2600:f0f0:0:218::/62
 add list=us-east-1-EC2-ipv6 address=2600:1f2c:c000::/36
+add list=us-east-1-EC2-ipv6 address=2600:f0fb:c808::/48
 add list=us-east-1-EC2-ipv6 address=2600:1f6a:9800::/46
 add list=us-east-1-EC2-ipv6 address=2600:1f2b:4000::/36
 add list=us-east-1-EC2-ipv6 address=2600:f0f0:701::/48

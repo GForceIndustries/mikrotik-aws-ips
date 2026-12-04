@@ -1,4 +1,4 @@
-# Generated on Thu Dec  3 05:27:58 2026 UTC
+# Generated on Fri Dec  4 06:15:20 2026 UTC
 /ipv6 firewall address-list
 add list=GLOBAL-AMAZON-ipv6 address=2605:9cc0:1ff0:6000::/56
 add list=GLOBAL-AMAZON-ipv6 address=2600:f0f0:cf9:d00::/56
