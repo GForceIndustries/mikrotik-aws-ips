@@ -1,4 +1,4 @@
-# Generated on Fri Dec  4 06:15:20 2026 UTC
+# Generated on Sat Dec  5 14:38:35 2026 UTC
 /ip firewall address-list
 add list=cn-northwest-1-EBS-ipv4 address=43.192.155.130/31
 add list=cn-northwest-1-EBS-ipv4 address=43.192.155.140/30

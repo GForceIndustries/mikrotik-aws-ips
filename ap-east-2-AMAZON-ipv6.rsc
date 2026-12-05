@@ -1,4 +1,4 @@
-# Generated on Fri Dec  4 06:15:20 2026 UTC
+# Generated on Sat Dec  5 14:38:35 2026 UTC
 /ipv6 firewall address-list
 add list=ap-east-2-AMAZON-ipv6 address=2406:daea:c800::/40
 add list=ap-east-2-AMAZON-ipv6 address=2406:da32:c800::/40

@@ -1,4 +1,4 @@
-# Generated on Fri Dec  4 06:15:20 2026 UTC
+# Generated on Sat Dec  5 14:38:35 2026 UTC
 /ip firewall address-list
 add list=us-west-2-AMAZON-ipv4 address=52.94.76.0/22
 add list=us-west-2-AMAZON-ipv4 address=15.230.102.0/24
@@ -261,6 +261,7 @@ add list=us-west-2-AMAZON-ipv4 address=52.46.249.0/24
 add list=us-west-2-AMAZON-ipv4 address=15.181.116.0/22
 add list=us-west-2-AMAZON-ipv4 address=64.66.129.0/24
 add list=us-west-2-AMAZON-ipv4 address=150.222.182.17/32
+add list=us-west-2-AMAZON-ipv4 address=64.113.200.0/21
 add list=us-west-2-AMAZON-ipv4 address=15.220.224.0/23
 add list=us-west-2-AMAZON-ipv4 address=150.222.39.64/26
 add list=us-west-2-AMAZON-ipv4 address=15.181.250.0/24

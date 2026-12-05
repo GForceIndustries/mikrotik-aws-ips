@@ -1,8 +1,9 @@
-# Generated on Fri Dec  4 06:15:20 2026 UTC
+# Generated on Sat Dec  5 14:38:35 2026 UTC
 /ip firewall address-list
 add list=sa-west-1-AMAZON-ipv4 address=15.248.168.0/21
 add list=sa-west-1-AMAZON-ipv4 address=23.254.120.0/21
 add list=sa-west-1-AMAZON-ipv4 address=35.71.91.0/24
+add list=sa-west-1-AMAZON-ipv4 address=3.45.144.0/20
 add list=sa-west-1-AMAZON-ipv4 address=13.248.81.0/24
 add list=sa-west-1-AMAZON-ipv4 address=16.12.120.0/22
 add list=sa-west-1-AMAZON-ipv4 address=3.4.12.56/32

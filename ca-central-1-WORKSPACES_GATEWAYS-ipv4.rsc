@@ -1,4 +1,4 @@
-# Generated on Fri Dec  4 06:15:20 2026 UTC
+# Generated on Sat Dec  5 14:38:35 2026 UTC
 /ip firewall address-list
 add list=ca-central-1-WORKSPACES_GATEWAYS-ipv4 address=15.223.100.0/24
 add list=ca-central-1-WORKSPACES_GATEWAYS-ipv4 address=15.223.102.0/23

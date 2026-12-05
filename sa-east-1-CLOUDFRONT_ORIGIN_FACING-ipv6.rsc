@@ -1,3 +1,3 @@
-# Generated on Fri Dec  4 06:15:20 2026 UTC
+# Generated on Sat Dec  5 14:38:35 2026 UTC
 /ipv6 firewall address-list
 add list=sa-east-1-CLOUDFRONT_ORIGIN_FACING-ipv6 address=2600:1f1e:a7:2300::/56
