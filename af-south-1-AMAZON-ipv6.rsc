@@ -1,4 +1,4 @@
-# Generated on Sat Dec  5 14:38:35 2026 UTC
+# Generated on Sun Dec  6 14:38:15 2026 UTC
 /ipv6 firewall address-list
 add list=af-south-1-AMAZON-ipv6 address=2406:daba:1000::/40
 add list=af-south-1-AMAZON-ipv6 address=2406:dabb:1000::/40

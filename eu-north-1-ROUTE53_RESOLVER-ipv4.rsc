@@ -1,4 +1,4 @@
-# Generated on Sat Dec  5 14:38:35 2026 UTC
+# Generated on Sun Dec  6 14:38:15 2026 UTC
 /ip firewall address-list
 add list=eu-north-1-ROUTE53_RESOLVER-ipv4 address=13.48.4.128/28
 add list=eu-north-1-ROUTE53_RESOLVER-ipv4 address=13.48.4.144/28

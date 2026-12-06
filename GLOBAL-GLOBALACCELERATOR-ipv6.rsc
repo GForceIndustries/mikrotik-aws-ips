@@ -1,4 +1,4 @@
-# Generated on Sat Dec  5 14:38:35 2026 UTC
+# Generated on Sun Dec  6 14:38:15 2026 UTC
 /ipv6 firewall address-list
 add list=GLOBAL-GLOBALACCELERATOR-ipv6 address=2600:9000:a800::/40
 add list=GLOBAL-GLOBALACCELERATOR-ipv6 address=2600:9000:a700::/40

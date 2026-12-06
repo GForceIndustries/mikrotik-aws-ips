@@ -1,3 +1,3 @@
-# Generated on Sat Dec  5 14:38:35 2026 UTC
+# Generated on Sun Dec  6 14:38:15 2026 UTC
 /ip firewall address-list
 add list=ap-southeast-5-WORKSPACES_GATEWAYS-ipv4 address=43.217.232.0/22
