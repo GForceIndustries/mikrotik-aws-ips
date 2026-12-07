@@ -1,4 +1,4 @@
-# Generated on Sun Dec  6 14:38:15 2026 UTC
+# Generated on Mon Dec  7 17:27:09 2026 UTC
 /ip firewall address-list
 add list=ca-central-1-AMAZON_APPFLOW-ipv4 address=3.96.2.68/30
 add list=ca-central-1-AMAZON_APPFLOW-ipv4 address=3.96.2.72/30

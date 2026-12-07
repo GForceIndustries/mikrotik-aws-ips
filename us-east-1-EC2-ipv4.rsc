@@ -1,4 +1,4 @@
-# Generated on Sun Dec  6 14:38:15 2026 UTC
+# Generated on Mon Dec  7 17:27:09 2026 UTC
 /ip firewall address-list
 add list=us-east-1-EC2-ipv4 address=15.181.232.0/21
 add list=us-east-1-EC2-ipv4 address=216.244.7.0/24
@@ -13,6 +13,7 @@ add list=us-east-1-EC2-ipv4 address=64.252.69.0/24
 add list=us-east-1-EC2-ipv4 address=216.244.40.0/21
 add list=us-east-1-EC2-ipv4 address=16.15.120.0/22
 add list=us-east-1-EC2-ipv4 address=3.4.0.0/24
+add list=us-east-1-EC2-ipv4 address=40.163.7.0/24
 add list=us-east-1-EC2-ipv4 address=15.220.222.0/23
 add list=us-east-1-EC2-ipv4 address=15.181.247.0/24
 add list=us-east-1-EC2-ipv4 address=18.232.0.0/14
@@ -209,6 +210,7 @@ add list=us-east-1-EC2-ipv4 address=54.172.0.0/15
 add list=us-east-1-EC2-ipv4 address=18.204.0.0/14
 add list=us-east-1-EC2-ipv4 address=54.88.0.0/14
 add list=us-east-1-EC2-ipv4 address=173.83.200.0/22
+add list=us-east-1-EC2-ipv4 address=40.163.6.0/24
 add list=us-east-1-EC2-ipv4 address=3.2.2.0/24
 add list=us-east-1-EC2-ipv4 address=64.252.66.0/24
 add list=us-east-1-EC2-ipv4 address=3.3.5.0/24
