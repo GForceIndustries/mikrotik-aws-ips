@@ -1,4 +1,4 @@
-# Generated on Mon Dec  7 17:27:09 2026 UTC
+# Generated on Tue Dec  8 17:02:42 2026 UTC
 /ip firewall address-list
 add list=us-west-2-AMAZON-ipv4 address=52.94.76.0/22
 add list=us-west-2-AMAZON-ipv4 address=15.230.102.0/24
@@ -45,7 +45,6 @@ add list=us-west-2-AMAZON-ipv4 address=52.94.128.0/22
 add list=us-west-2-AMAZON-ipv4 address=35.50.132.0/24
 add list=us-west-2-AMAZON-ipv4 address=70.224.192.0/18
 add list=us-west-2-AMAZON-ipv4 address=69.107.10.136/29
-add list=us-west-2-AMAZON-ipv4 address=16.21.104.0/22
 add list=us-west-2-AMAZON-ipv4 address=15.220.32.0/21
 add list=us-west-2-AMAZON-ipv4 address=15.221.148.0/23
 add list=us-west-2-AMAZON-ipv4 address=52.93.246.218/31
@@ -168,7 +167,6 @@ add list=us-west-2-AMAZON-ipv4 address=16.149.0.0/16
 add list=us-west-2-AMAZON-ipv4 address=52.95.40.0/24
 add list=us-west-2-AMAZON-ipv4 address=198.41.105.0/24
 add list=us-west-2-AMAZON-ipv4 address=15.193.136.0/22
-add list=us-west-2-AMAZON-ipv4 address=16.21.100.0/22
 add list=us-west-2-AMAZON-ipv4 address=104.255.57.178/32
 add list=us-west-2-AMAZON-ipv4 address=15.253.0.0/16
 add list=us-west-2-AMAZON-ipv4 address=35.34.97.0/24
@@ -233,7 +231,6 @@ add list=us-west-2-AMAZON-ipv4 address=15.221.1.0/24
 add list=us-west-2-AMAZON-ipv4 address=52.94.197.0/24
 add list=us-west-2-AMAZON-ipv4 address=54.184.0.0/13
 add list=us-west-2-AMAZON-ipv4 address=16.147.0.0/16
-add list=us-west-2-AMAZON-ipv4 address=16.21.108.0/22
 add list=us-west-2-AMAZON-ipv4 address=52.144.197.128/26
 add list=us-west-2-AMAZON-ipv4 address=173.83.204.0/23
 add list=us-west-2-AMAZON-ipv4 address=35.54.62.0/24
@@ -249,7 +246,6 @@ add list=us-west-2-AMAZON-ipv4 address=216.244.5.0/24
 add list=us-west-2-AMAZON-ipv4 address=35.155.0.0/16
 add list=us-west-2-AMAZON-ipv4 address=54.239.2.0/23
 add list=us-west-2-AMAZON-ipv4 address=3.4.12.42/32
-add list=us-west-2-AMAZON-ipv4 address=16.21.96.0/22
 add list=us-west-2-AMAZON-ipv4 address=104.153.113.0/24
 add list=us-west-2-AMAZON-ipv4 address=54.239.0.32/28
 add list=us-west-2-AMAZON-ipv4 address=52.10.0.0/15

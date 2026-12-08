@@ -1,3 +1,3 @@
-# Generated on Mon Dec  7 17:27:09 2026 UTC
+# Generated on Tue Dec  8 17:02:42 2026 UTC
 /ip firewall address-list
 add list=eu-central-1-AURORA_DSQL-ipv4 address=18.96.39.128/25

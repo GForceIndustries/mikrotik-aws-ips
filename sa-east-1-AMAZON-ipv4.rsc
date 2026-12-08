@@ -1,4 +1,4 @@
-# Generated on Mon Dec  7 17:27:09 2026 UTC
+# Generated on Tue Dec  8 17:02:42 2026 UTC
 /ip firewall address-list
 add list=sa-east-1-AMAZON-ipv4 address=56.1.0.0/16
 add list=sa-east-1-AMAZON-ipv4 address=56.5.0.0/16

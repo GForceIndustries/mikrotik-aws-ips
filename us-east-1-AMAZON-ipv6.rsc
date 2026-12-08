@@ -1,4 +1,4 @@
-# Generated on Mon Dec  7 17:27:09 2026 UTC
+# Generated on Tue Dec  8 17:02:42 2026 UTC
 /ipv6 firewall address-list
 add list=us-east-1-AMAZON-ipv6 address=2600:1f6a:c800::/46
 add list=us-east-1-AMAZON-ipv6 address=2600:f0f0:2::/48
@@ -308,6 +308,7 @@ add list=us-east-1-AMAZON-ipv6 address=2600:1f70:8000::/39
 add list=us-east-1-AMAZON-ipv6 address=2600:1fb9:8000::/39
 add list=us-east-1-AMAZON-ipv6 address=2600:f0f0:0:210::/62
 add list=us-east-1-AMAZON-ipv6 address=2600:f0fb:ca00::/52
+add list=us-east-1-AMAZON-ipv6 address=2620:107:4000:8c00::/56
 add list=us-east-1-AMAZON-ipv6 address=2600:f0f0:4100::/48
 add list=us-east-1-AMAZON-ipv6 address=2605:b140:9802::/48
 add list=us-east-1-AMAZON-ipv6 address=2600:f008:300::/40

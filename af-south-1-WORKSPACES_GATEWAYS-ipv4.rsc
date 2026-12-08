@@ -1,4 +1,4 @@
-# Generated on Mon Dec  7 17:27:09 2026 UTC
+# Generated on Tue Dec  8 17:02:42 2026 UTC
 /ip firewall address-list
 add list=af-south-1-WORKSPACES_GATEWAYS-ipv4 address=13.246.108.0/22
 add list=af-south-1-WORKSPACES_GATEWAYS-ipv4 address=13.246.120.0/22
