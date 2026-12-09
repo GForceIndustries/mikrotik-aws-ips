@@ -1,4 +1,4 @@
-# Generated on Tue Dec  8 17:02:42 2026 UTC
+# Generated on Wed Dec  9 19:17:50 2026 UTC
 /ip firewall address-list
 add list=ap-east-2-EC2-ipv4 address=5.60.0.0/20
 add list=ap-east-2-EC2-ipv4 address=3.2.101.0/24

@@ -1,4 +1,4 @@
-# Generated on Tue Dec  8 17:02:42 2026 UTC
+# Generated on Wed Dec  9 19:17:50 2026 UTC
 /ipv6 firewall address-list
 add list=cn-north-1-S3-ipv6 address=240f:80fa:8000::/40
 add list=cn-north-1-S3-ipv6 address=2400:7fc0:2800::/40

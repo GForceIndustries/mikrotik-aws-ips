@@ -1,4 +1,4 @@
-# Generated on Tue Dec  8 17:02:42 2026 UTC
+# Generated on Wed Dec  9 19:17:50 2026 UTC
 /ip firewall address-list
 add list=sa-east-1-WORKSPACES_GATEWAYS-ipv4 address=15.228.64.0/22
 add list=sa-east-1-WORKSPACES_GATEWAYS-ipv4 address=18.230.103.0/24

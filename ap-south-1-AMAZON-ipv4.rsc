@@ -1,4 +1,4 @@
-# Generated on Tue Dec  8 17:02:42 2026 UTC
+# Generated on Wed Dec  9 19:17:50 2026 UTC
 /ip firewall address-list
 add list=ap-south-1-AMAZON-ipv4 address=16.4.0.0/16
 add list=ap-south-1-AMAZON-ipv4 address=3.108.0.0/14
@@ -10,6 +10,7 @@ add list=ap-south-1-AMAZON-ipv4 address=15.220.216.0/22
 add list=ap-south-1-AMAZON-ipv4 address=35.54.58.0/24
 add list=ap-south-1-AMAZON-ipv4 address=13.204.0.0/14
 add list=ap-south-1-AMAZON-ipv4 address=52.93.79.0/24
+add list=ap-south-1-AMAZON-ipv4 address=15.248.200.66/32
 add list=ap-south-1-AMAZON-ipv4 address=15.230.70.0/26
 add list=ap-south-1-AMAZON-ipv4 address=15.230.253.0/24
 add list=ap-south-1-AMAZON-ipv4 address=52.93.127.126/32
@@ -55,6 +56,7 @@ add list=ap-south-1-AMAZON-ipv4 address=52.95.249.0/24
 add list=ap-south-1-AMAZON-ipv4 address=65.0.0.0/14
 add list=ap-south-1-AMAZON-ipv4 address=15.230.70.64/26
 add list=ap-south-1-AMAZON-ipv4 address=88.108.0.0/14
+add list=ap-south-1-AMAZON-ipv4 address=15.248.200.64/32
 add list=ap-south-1-AMAZON-ipv4 address=64.252.101.0/24
 add list=ap-south-1-AMAZON-ipv4 address=15.220.227.0/24
 add list=ap-south-1-AMAZON-ipv4 address=3.2.116.0/24
@@ -68,6 +70,7 @@ add list=ap-south-1-AMAZON-ipv4 address=15.220.136.0/21
 add list=ap-south-1-AMAZON-ipv4 address=64.66.152.0/24
 add list=ap-south-1-AMAZON-ipv4 address=52.93.126.205/32
 add list=ap-south-1-AMAZON-ipv4 address=15.230.54.0/24
+add list=ap-south-1-AMAZON-ipv4 address=15.248.200.67/32
 add list=ap-south-1-AMAZON-ipv4 address=13.162.0.0/16
 add list=ap-south-1-AMAZON-ipv4 address=150.222.115.0/24
 add list=ap-south-1-AMAZON-ipv4 address=52.219.160.0/23
@@ -84,6 +87,7 @@ add list=ap-south-1-AMAZON-ipv4 address=150.222.8.0/24
 add list=ap-south-1-AMAZON-ipv4 address=52.93.99.0/24
 add list=ap-south-1-AMAZON-ipv4 address=13.200.0.0/15
 add list=ap-south-1-AMAZON-ipv4 address=15.248.24.0/22
+add list=ap-south-1-AMAZON-ipv4 address=15.248.200.65/32
 add list=ap-south-1-AMAZON-ipv4 address=18.96.224.0/19
 add list=ap-south-1-AMAZON-ipv4 address=52.94.248.144/28
 add list=ap-south-1-AMAZON-ipv4 address=99.82.160.0/24
