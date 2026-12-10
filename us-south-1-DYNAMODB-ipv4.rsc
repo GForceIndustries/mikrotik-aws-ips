@@ -1,4 +1,4 @@
-# Generated on Wed Dec  9 19:17:50 2026 UTC
+# Generated on Thu Dec 10 21:13:09 2026 UTC
 /ip firewall address-list
 add list=us-south-1-DYNAMODB-ipv4 address=35.71.90.0/24
 add list=us-south-1-DYNAMODB-ipv4 address=13.248.82.0/24

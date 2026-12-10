@@ -1,4 +1,4 @@
-# Generated on Wed Dec  9 19:17:50 2026 UTC
+# Generated on Thu Dec 10 21:13:09 2026 UTC
 /ip firewall address-list
 add list=us-west-2-WORKSPACES_GATEWAYS-ipv4 address=34.223.96.0/22
 add list=us-west-2-WORKSPACES_GATEWAYS-ipv4 address=35.80.88.0/22

@@ -1,4 +1,4 @@
-# Generated on Wed Dec  9 19:17:50 2026 UTC
+# Generated on Thu Dec 10 21:13:09 2026 UTC
 /ip firewall address-list
 add list=ap-southeast-1-API_GATEWAY-ipv4 address=13.214.224.0/23
 add list=ap-southeast-1-API_GATEWAY-ipv4 address=13.214.228.0/22

@@ -1,4 +1,4 @@
-# Generated on Wed Dec  9 19:17:50 2026 UTC
+# Generated on Thu Dec 10 21:13:09 2026 UTC
 /ipv6 firewall address-list
 add list=ap-southeast-2-AMAZON-ipv6 address=2600:f0f0:c146::/48
 add list=ap-southeast-2-AMAZON-ipv6 address=2606:f40:ffef::/48
@@ -22,7 +22,6 @@ add list=ap-southeast-2-AMAZON-ipv6 address=2600:1f01:490a::/47
 add list=ap-southeast-2-AMAZON-ipv6 address=2400:6500:0:7200::/56
 add list=ap-southeast-2-AMAZON-ipv6 address=2600:f0f0:c005::/48
 add list=ap-southeast-2-AMAZON-ipv6 address=2403:b300::/48
-add list=ap-southeast-2-AMAZON-ipv6 address=2606:7b40:1b07:4200::/56
 add list=ap-southeast-2-AMAZON-ipv6 address=2406:daf4:c000::/40
 add list=ap-southeast-2-AMAZON-ipv6 address=2600:f0f0:e38::/48
 add list=ap-southeast-2-AMAZON-ipv6 address=2600:f0f0:610f::/48

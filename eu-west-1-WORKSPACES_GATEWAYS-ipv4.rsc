@@ -1,4 +1,4 @@
-# Generated on Wed Dec  9 19:17:50 2026 UTC
+# Generated on Thu Dec 10 21:13:09 2026 UTC
 /ip firewall address-list
 add list=eu-west-1-WORKSPACES_GATEWAYS-ipv4 address=3.248.176.0/22
 add list=eu-west-1-WORKSPACES_GATEWAYS-ipv4 address=3.249.28.0/23
