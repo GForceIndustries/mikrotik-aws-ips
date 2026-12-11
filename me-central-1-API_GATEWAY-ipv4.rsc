@@ -1,4 +1,4 @@
-# Generated on Thu Dec 10 21:13:09 2026 UTC
+# Generated on Fri Dec 11 22:16:54 2026 UTC
 /ip firewall address-list
 add list=me-central-1-API_GATEWAY-ipv4 address=3.28.64.0/24
 add list=me-central-1-API_GATEWAY-ipv4 address=3.29.89.0/24

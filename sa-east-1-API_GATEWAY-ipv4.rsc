@@ -1,4 +1,4 @@
-# Generated on Thu Dec 10 21:13:09 2026 UTC
+# Generated on Fri Dec 11 22:16:54 2026 UTC
 /ip firewall address-list
 add list=sa-east-1-API_GATEWAY-ipv4 address=15.228.129.0/24
 add list=sa-east-1-API_GATEWAY-ipv4 address=15.228.144.0/24

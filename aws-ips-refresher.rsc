@@ -1,4 +1,4 @@
-# Generated on Thu Dec 10 21:13:09 2026 UTC
+# Generated on Fri Dec 11 22:16:54 2026 UTC
 file remove [find name~"^aws.*ipv..rsc"]
 /system script
 remove [find name="aws-ips-refresher"]

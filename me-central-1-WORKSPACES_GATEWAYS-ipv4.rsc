@@ -1,3 +1,3 @@
-# Generated on Thu Dec 10 21:13:09 2026 UTC
+# Generated on Fri Dec 11 22:16:54 2026 UTC
 /ip firewall address-list
 add list=me-central-1-WORKSPACES_GATEWAYS-ipv4 address=51.112.196.0/22
