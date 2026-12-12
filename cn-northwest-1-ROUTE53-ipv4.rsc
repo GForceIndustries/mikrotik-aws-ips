@@ -1,4 +1,4 @@
-# Generated on Fri Dec 11 22:16:54 2026 UTC
+# Generated on Sat Dec 12 20:58:28 2026 UTC
 /ip firewall address-list
 add list=cn-northwest-1-ROUTE53-ipv4 address=52.82.176.0/22
 add list=cn-northwest-1-ROUTE53-ipv4 address=52.82.180.0/22

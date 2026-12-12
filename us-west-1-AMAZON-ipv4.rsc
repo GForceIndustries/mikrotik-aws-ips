@@ -1,4 +1,4 @@
-# Generated on Fri Dec 11 22:16:54 2026 UTC
+# Generated on Sat Dec 12 20:58:28 2026 UTC
 /ip firewall address-list
 add list=us-west-1-AMAZON-ipv4 address=52.93.178.234/32
 add list=us-west-1-AMAZON-ipv4 address=150.222.234.54/31

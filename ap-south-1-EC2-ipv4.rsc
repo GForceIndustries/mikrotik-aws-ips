@@ -1,4 +1,4 @@
-# Generated on Fri Dec 11 22:16:54 2026 UTC
+# Generated on Sat Dec 12 20:58:28 2026 UTC
 /ip firewall address-list
 add list=ap-south-1-EC2-ipv4 address=16.4.0.0/16
 add list=ap-south-1-EC2-ipv4 address=3.108.0.0/14
@@ -7,6 +7,7 @@ add list=ap-south-1-EC2-ipv4 address=35.54.58.0/24
 add list=ap-south-1-EC2-ipv4 address=13.204.0.0/14
 add list=ap-south-1-EC2-ipv4 address=99.77.238.0/24
 add list=ap-south-1-EC2-ipv4 address=35.55.15.0/24
+add list=ap-south-1-EC2-ipv4 address=56.244.0.0/16
 add list=ap-south-1-EC2-ipv4 address=3.5.208.0/22
 add list=ap-south-1-EC2-ipv4 address=35.50.233.0/24
 add list=ap-south-1-EC2-ipv4 address=35.55.14.0/24

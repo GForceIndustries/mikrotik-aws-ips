@@ -1,4 +1,4 @@
-# Generated on Fri Dec 11 22:16:54 2026 UTC
+# Generated on Sat Dec 12 20:58:28 2026 UTC
 /ip firewall address-list
 add list=me-south-1-AMAZON-ipv4 address=99.78.220.128/27
 add list=me-south-1-AMAZON-ipv4 address=15.185.0.0/16
