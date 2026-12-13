@@ -1,4 +1,4 @@
-# Generated on Sat Dec 12 20:58:28 2026 UTC
+# Generated on Sun Dec 13 20:13:52 2026 UTC
 /ip firewall address-list
 add list=ap-northeast-1-S3-ipv4 address=52.219.68.0/22
 add list=ap-northeast-1-S3-ipv4 address=52.219.162.0/23

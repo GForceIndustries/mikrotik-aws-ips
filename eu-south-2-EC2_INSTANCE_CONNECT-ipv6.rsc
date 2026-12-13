@@ -1,3 +1,3 @@
-# Generated on Sat Dec 12 20:58:28 2026 UTC
+# Generated on Sun Dec 13 20:13:52 2026 UTC
 /ipv6 firewall address-list
 add list=eu-south-2-EC2_INSTANCE_CONNECT-ipv6 address=2a05:d011:cbe:f700::/56

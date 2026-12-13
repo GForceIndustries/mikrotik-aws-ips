@@ -1,3 +1,3 @@
-# Generated on Sat Dec 12 20:58:28 2026 UTC
+# Generated on Sun Dec 13 20:13:52 2026 UTC
 /ipv6 firewall address-list
 add list=ca-west-1-WORKSPACES_GATEWAYS-ipv6 address=2600:1f2a:401c::/48

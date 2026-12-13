@@ -1,4 +1,4 @@
-# Generated on Sat Dec 12 20:58:28 2026 UTC
+# Generated on Sun Dec 13 20:13:52 2026 UTC
 /ip firewall address-list
 add list=eusc-de-east-1-CLOUDFRONT_ORIGIN_FACING-ipv4 address=51.74.21.0/24
 add list=eusc-de-east-1-CLOUDFRONT_ORIGIN_FACING-ipv4 address=51.74.22.0/24
