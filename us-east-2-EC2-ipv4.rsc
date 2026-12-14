@@ -1,4 +1,4 @@
-# Generated on Sun Dec 13 20:13:52 2026 UTC
+# Generated on Mon Dec 14 23:11:19 2026 UTC
 /ip firewall address-list
 add list=us-east-2-EC2-ipv4 address=3.2.105.0/24
 add list=us-east-2-EC2-ipv4 address=3.5.100.0/22
@@ -29,6 +29,7 @@ add list=us-east-2-EC2-ipv4 address=18.190.0.0/16
 add list=us-east-2-EC2-ipv4 address=216.198.194.0/24
 add list=us-east-2-EC2-ipv4 address=192.43.184.0/24
 add list=us-east-2-EC2-ipv4 address=75.3.128.0/18
+add list=us-east-2-EC2-ipv4 address=16.15.140.0/22
 add list=us-east-2-EC2-ipv4 address=16.15.124.0/22
 add list=us-east-2-EC2-ipv4 address=99.77.131.0/24
 add list=us-east-2-EC2-ipv4 address=35.50.161.0/24
@@ -68,6 +69,7 @@ add list=us-east-2-EC2-ipv4 address=3.13.0.0/16
 add list=us-east-2-EC2-ipv4 address=99.150.0.0/21
 add list=us-east-2-EC2-ipv4 address=1.178.8.0/24
 add list=us-east-2-EC2-ipv4 address=3.16.0.0/14
+add list=us-east-2-EC2-ipv4 address=16.15.136.0/22
 add list=us-east-2-EC2-ipv4 address=35.50.144.0/24
 add list=us-east-2-EC2-ipv4 address=202.174.132.0/22
 add list=us-east-2-EC2-ipv4 address=3.14.0.0/15
@@ -79,6 +81,7 @@ add list=us-east-2-EC2-ipv4 address=198.99.2.0/24
 add list=us-east-2-EC2-ipv4 address=192.189.197.0/24
 add list=us-east-2-EC2-ipv4 address=3.20.0.0/14
 add list=us-east-2-EC2-ipv4 address=103.14.4.0/23
+add list=us-east-2-EC2-ipv4 address=16.15.144.0/22
 add list=us-east-2-EC2-ipv4 address=40.235.192.0/18
 add list=us-east-2-EC2-ipv4 address=64.252.77.0/24
 add list=us-east-2-EC2-ipv4 address=13.184.0.0/13

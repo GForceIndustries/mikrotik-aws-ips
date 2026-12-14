@@ -1,4 +1,4 @@
-# Generated on Sun Dec 13 20:13:52 2026 UTC
+# Generated on Mon Dec 14 23:11:19 2026 UTC
 /ip firewall address-list
 add list=us-east-2-AMAZON-ipv4 address=3.2.105.0/24
 add list=us-east-2-AMAZON-ipv4 address=15.230.39.60/31
@@ -109,6 +109,7 @@ add list=us-east-2-AMAZON-ipv4 address=52.93.199.92/32
 add list=us-east-2-AMAZON-ipv4 address=3.3.28.0/22
 add list=us-east-2-AMAZON-ipv4 address=15.230.39.170/31
 add list=us-east-2-AMAZON-ipv4 address=52.93.199.30/32
+add list=us-east-2-AMAZON-ipv4 address=16.15.140.0/22
 add list=us-east-2-AMAZON-ipv4 address=52.95.24.0/22
 add list=us-east-2-AMAZON-ipv4 address=15.230.39.122/31
 add list=us-east-2-AMAZON-ipv4 address=15.230.39.152/31
@@ -257,6 +258,7 @@ add list=us-east-2-AMAZON-ipv4 address=15.230.39.8/31
 add list=us-east-2-AMAZON-ipv4 address=52.93.199.27/32
 add list=us-east-2-AMAZON-ipv4 address=3.16.0.0/14
 add list=us-east-2-AMAZON-ipv4 address=15.230.39.164/31
+add list=us-east-2-AMAZON-ipv4 address=16.15.136.0/22
 add list=us-east-2-AMAZON-ipv4 address=104.255.57.167/32
 add list=us-east-2-AMAZON-ipv4 address=52.93.199.100/32
 add list=us-east-2-AMAZON-ipv4 address=15.230.39.234/31
@@ -300,6 +302,7 @@ add list=us-east-2-AMAZON-ipv4 address=52.219.228.0/22
 add list=us-east-2-AMAZON-ipv4 address=15.230.39.178/31
 add list=us-east-2-AMAZON-ipv4 address=103.14.4.0/23
 add list=us-east-2-AMAZON-ipv4 address=52.93.199.94/32
+add list=us-east-2-AMAZON-ipv4 address=16.15.144.0/22
 add list=us-east-2-AMAZON-ipv4 address=40.235.192.0/18
 add list=us-east-2-AMAZON-ipv4 address=52.93.199.99/32
 add list=us-east-2-AMAZON-ipv4 address=104.255.57.175/32

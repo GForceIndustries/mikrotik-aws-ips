@@ -1,3 +1,3 @@
-# Generated on Sun Dec 13 20:13:52 2026 UTC
+# Generated on Mon Dec 14 23:11:19 2026 UTC
 /ipv6 firewall address-list
 add list=eu-central-1-CLOUDFRONT_ORIGIN_FACING-ipv6 address=2a05:d014:1362:b000::/56

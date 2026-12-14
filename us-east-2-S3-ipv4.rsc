@@ -1,4 +1,4 @@
-# Generated on Sun Dec 13 20:13:52 2026 UTC
+# Generated on Mon Dec 14 23:11:19 2026 UTC
 /ip firewall address-list
 add list=us-east-2-S3-ipv4 address=3.2.105.0/24
 add list=us-east-2-S3-ipv4 address=3.5.100.0/22
@@ -12,6 +12,7 @@ add list=us-east-2-S3-ipv4 address=3.5.128.0/22
 add list=us-east-2-S3-ipv4 address=16.15.128.0/22
 add list=us-east-2-S3-ipv4 address=52.219.142.0/24
 add list=us-east-2-S3-ipv4 address=16.15.132.0/22
+add list=us-east-2-S3-ipv4 address=16.15.140.0/22
 add list=us-east-2-S3-ipv4 address=16.15.124.0/22
 add list=us-east-2-S3-ipv4 address=52.219.96.0/20
 add list=us-east-2-S3-ipv4 address=3.5.132.0/23
@@ -21,10 +22,12 @@ add list=us-east-2-S3-ipv4 address=3.5.108.0/22
 add list=us-east-2-S3-ipv4 address=18.34.252.0/22
 add list=us-east-2-S3-ipv4 address=16.12.64.0/22
 add list=us-east-2-S3-ipv4 address=52.219.176.0/22
+add list=us-east-2-S3-ipv4 address=16.15.136.0/22
 add list=us-east-2-S3-ipv4 address=16.12.60.0/22
 add list=us-east-2-S3-ipv4 address=52.219.224.0/22
 add list=us-east-2-S3-ipv4 address=52.219.80.0/20
 add list=us-east-2-S3-ipv4 address=52.219.228.0/22
+add list=us-east-2-S3-ipv4 address=16.15.144.0/22
 add list=us-east-2-S3-ipv4 address=16.15.28.0/22
 add list=us-east-2-S3-ipv4 address=1.178.8.0/24
 add list=us-east-2-S3-ipv4 address=3.141.102.208/28
