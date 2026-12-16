@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 01:28:02 2026 UTC
+# Generated on Wed Dec 16 16:15:11 2026 UTC
 /ip firewall address-list
 add list=ap-northeast-1-KINESIS_VIDEO_STREAMS-ipv4 address=35.72.36.140/31
 add list=ap-northeast-1-KINESIS_VIDEO_STREAMS-ipv4 address=35.72.36.142/31

@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 01:28:02 2026 UTC
+# Generated on Wed Dec 16 16:15:11 2026 UTC
 /ipv6 firewall address-list
 add list=eu-south-2-EFS-ipv6 address=2a05:d011:ab7:bb00::/56
 add list=eu-south-2-EFS-ipv6 address=2a05:d011:fbb:2500::/56

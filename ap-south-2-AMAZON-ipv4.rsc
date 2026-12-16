@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 01:28:02 2026 UTC
+# Generated on Wed Dec 16 16:15:11 2026 UTC
 /ip firewall address-list
 add list=ap-south-2-AMAZON-ipv4 address=98.131.0.0/16
 add list=ap-south-2-AMAZON-ipv4 address=52.93.115.0/24
@@ -43,6 +43,7 @@ add list=ap-south-2-AMAZON-ipv4 address=16.214.44.0/22
 add list=ap-south-2-AMAZON-ipv4 address=99.87.8.0/21
 add list=ap-south-2-AMAZON-ipv4 address=150.222.50.128/27
 add list=ap-south-2-AMAZON-ipv4 address=40.195.0.0/16
+add list=ap-south-2-AMAZON-ipv4 address=16.113.212.0/23
 add list=ap-south-2-AMAZON-ipv4 address=16.113.58.0/23
 add list=ap-south-2-AMAZON-ipv4 address=18.60.125.0/24
 add list=ap-south-2-AMAZON-ipv4 address=18.60.127.0/24

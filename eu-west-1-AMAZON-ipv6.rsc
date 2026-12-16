@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 01:28:02 2026 UTC
+# Generated on Wed Dec 16 16:15:11 2026 UTC
 /ipv6 firewall address-list
 add list=eu-west-1-AMAZON-ipv6 address=2600:1f01:4822::/56
 add list=eu-west-1-AMAZON-ipv6 address=2600:f0f0:1:1a00::/56
@@ -76,6 +76,7 @@ add list=eu-west-1-AMAZON-ipv6 address=2600:f0f0:e1c::/48
 add list=eu-west-1-AMAZON-ipv6 address=2600:f0f3:f010:1300::/56
 add list=eu-west-1-AMAZON-ipv6 address=2a05:d038:8000::/40
 add list=eu-west-1-AMAZON-ipv6 address=2a05:d05a:8000::/40
+add list=eu-west-1-AMAZON-ipv6 address=2600:1f01:4956::/47
 add list=eu-west-1-AMAZON-ipv6 address=2600:f0f2:7015::/48
 add list=eu-west-1-AMAZON-ipv6 address=2a05:d068:8000::/40
 add list=eu-west-1-AMAZON-ipv6 address=2600:f0f0:c136::/48
