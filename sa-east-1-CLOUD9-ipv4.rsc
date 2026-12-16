@@ -1,4 +1,4 @@
-# Generated on Mon Dec 14 23:11:19 2026 UTC
+# Generated on Wed Dec 16 01:28:02 2026 UTC
 /ip firewall address-list
 add list=sa-east-1-CLOUD9-ipv4 address=18.230.46.0/27
 add list=sa-east-1-CLOUD9-ipv4 address=18.230.46.32/27

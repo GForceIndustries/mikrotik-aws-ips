@@ -1,4 +1,4 @@
-# Generated on Mon Dec 14 23:11:19 2026 UTC
+# Generated on Wed Dec 16 01:28:02 2026 UTC
 /ip firewall address-list
 add list=af-south-1-API_GATEWAY-ipv4 address=13.244.132.0/23
 add list=af-south-1-API_GATEWAY-ipv4 address=13.246.70.0/23

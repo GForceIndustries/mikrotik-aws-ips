@@ -1,4 +1,4 @@
-# Generated on Mon Dec 14 23:11:19 2026 UTC
+# Generated on Wed Dec 16 01:28:02 2026 UTC
 /ip firewall address-list
 add list=us-west-2-GLOBALACCELERATOR-ipv4 address=35.34.97.0/24
 add list=us-west-2-GLOBALACCELERATOR-ipv4 address=13.248.112.0/24

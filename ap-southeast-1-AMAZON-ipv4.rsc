@@ -1,4 +1,4 @@
-# Generated on Mon Dec 14 23:11:19 2026 UTC
+# Generated on Wed Dec 16 01:28:02 2026 UTC
 /ip firewall address-list
 add list=ap-southeast-1-AMAZON-ipv4 address=150.222.78.0/24
 add list=ap-southeast-1-AMAZON-ipv4 address=150.222.43.0/26
@@ -229,3 +229,4 @@ add list=ap-southeast-1-AMAZON-ipv4 address=47.129.81.64/26
 add list=ap-southeast-1-AMAZON-ipv4 address=47.129.90.0/24
 add list=ap-southeast-1-AMAZON-ipv4 address=47.130.7.128/25
 add list=ap-southeast-1-AMAZON-ipv4 address=47.131.230.0/23
+add list=ap-southeast-1-AMAZON-ipv4 address=56.10.210.0/23

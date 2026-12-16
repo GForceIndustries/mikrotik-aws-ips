@@ -1,4 +1,4 @@
-# Generated on Mon Dec 14 23:11:19 2026 UTC
+# Generated on Wed Dec 16 01:28:02 2026 UTC
 /ip firewall address-list
 add list=eu-central-1-AMAZON-ipv4 address=15.230.15.29/32
 add list=eu-central-1-AMAZON-ipv4 address=15.230.15.76/31
@@ -42,6 +42,7 @@ add list=eu-central-1-AMAZON-ipv4 address=150.222.152.38/32
 add list=eu-central-1-AMAZON-ipv4 address=15.230.15.120/31
 add list=eu-central-1-AMAZON-ipv4 address=150.222.86.0/24
 add list=eu-central-1-AMAZON-ipv4 address=150.222.144.33/32
+add list=eu-central-1-AMAZON-ipv4 address=69.107.13.192/29
 add list=eu-central-1-AMAZON-ipv4 address=104.153.114.0/24
 add list=eu-central-1-AMAZON-ipv4 address=150.222.144.100/32
 add list=eu-central-1-AMAZON-ipv4 address=3.2.112.0/24
@@ -71,6 +72,7 @@ add list=eu-central-1-AMAZON-ipv4 address=15.230.15.168/31
 add list=eu-central-1-AMAZON-ipv4 address=3.4.12.51/32
 add list=eu-central-1-AMAZON-ipv4 address=15.230.15.200/31
 add list=eu-central-1-AMAZON-ipv4 address=150.222.152.35/32
+add list=eu-central-1-AMAZON-ipv4 address=3.33.3.0/24
 add list=eu-central-1-AMAZON-ipv4 address=15.230.15.30/32
 add list=eu-central-1-AMAZON-ipv4 address=150.222.5.0/24
 add list=eu-central-1-AMAZON-ipv4 address=15.230.15.150/31
@@ -305,6 +307,7 @@ add list=eu-central-1-AMAZON-ipv4 address=52.95.248.0/24
 add list=eu-central-1-AMAZON-ipv4 address=15.230.15.56/31
 add list=eu-central-1-AMAZON-ipv4 address=15.230.15.158/31
 add list=eu-central-1-AMAZON-ipv4 address=52.94.146.0/24
+add list=eu-central-1-AMAZON-ipv4 address=69.107.13.200/29
 add list=eu-central-1-AMAZON-ipv4 address=52.144.211.0/26
 add list=eu-central-1-AMAZON-ipv4 address=35.55.18.0/24
 add list=eu-central-1-AMAZON-ipv4 address=18.89.0.0/18

@@ -1,3 +1,3 @@
-# Generated on Mon Dec 14 23:11:19 2026 UTC
+# Generated on Wed Dec 16 01:28:02 2026 UTC
 /ipv6 firewall address-list
 add list=ap-northeast-2-AMAZON_CONNECT-ipv6 address=2600:f0f2:7106::/48
