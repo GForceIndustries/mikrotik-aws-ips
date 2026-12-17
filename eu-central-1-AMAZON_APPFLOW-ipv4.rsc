@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 16:15:11 2026 UTC
+# Generated on Thu Dec 17 11:51:51 2026 UTC
 /ip firewall address-list
 add list=eu-central-1-AMAZON_APPFLOW-ipv4 address=3.127.48.244/30
 add list=eu-central-1-AMAZON_APPFLOW-ipv4 address=3.127.48.248/30

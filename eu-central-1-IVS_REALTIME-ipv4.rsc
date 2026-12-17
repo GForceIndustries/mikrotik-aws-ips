@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 16:15:11 2026 UTC
+# Generated on Thu Dec 17 11:51:51 2026 UTC
 /ip firewall address-list
 add list=eu-central-1-IVS_REALTIME-ipv4 address=35.50.192.0/24
 add list=eu-central-1-IVS_REALTIME-ipv4 address=35.55.17.0/24

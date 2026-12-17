@@ -1,6 +1,7 @@
-# Generated on Wed Dec 16 16:15:11 2026 UTC
+# Generated on Thu Dec 17 11:51:51 2026 UTC
 /ip firewall address-list
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.20/32
+add list=us-south-1-AMAZON-ipv4 address=15.248.192.7/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.21/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.8/32
 add list=us-south-1-AMAZON-ipv4 address=52.94.250.192/28
@@ -16,11 +17,13 @@ add list=us-south-1-AMAZON-ipv4 address=15.248.192.4/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.6/32
 add list=us-south-1-AMAZON-ipv4 address=150.222.56.0/27
 add list=us-south-1-AMAZON-ipv4 address=64.37.64.0/18
+add list=us-south-1-AMAZON-ipv4 address=15.248.192.8/32
 add list=us-south-1-AMAZON-ipv4 address=23.254.32.0/21
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.9/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.195.0/24
 add list=us-south-1-AMAZON-ipv4 address=150.222.55.192/27
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.1/32
+add list=us-south-1-AMAZON-ipv4 address=15.248.192.6/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.3/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.14/32
 add list=us-south-1-AMAZON-ipv4 address=150.222.55.224/27
@@ -49,6 +52,7 @@ add list=us-south-1-AMAZON-ipv4 address=15.248.198.0/24
 add list=us-south-1-AMAZON-ipv4 address=15.248.192.5/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.24/31
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.22/32
+add list=us-south-1-AMAZON-ipv4 address=15.248.192.9/32
 add list=us-south-1-AMAZON-ipv4 address=1.179.103.0/24
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.26/31
 add list=us-south-1-AMAZON-ipv4 address=15.177.108.0/24

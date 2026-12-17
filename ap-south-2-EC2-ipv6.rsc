@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 16:15:11 2026 UTC
+# Generated on Thu Dec 17 11:51:51 2026 UTC
 /ipv6 firewall address-list
 add list=ap-south-2-EC2-ipv6 address=2600:f005:8000::/40
 add list=ap-south-2-EC2-ipv6 address=2406:da1b::/36

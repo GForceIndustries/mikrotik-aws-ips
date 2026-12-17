@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 16:15:11 2026 UTC
+# Generated on Thu Dec 17 11:51:51 2026 UTC
 /ip firewall address-list
 add list=ap-east-1-GLOBALACCELERATOR-ipv4 address=35.34.102.0/24
 add list=ap-east-1-GLOBALACCELERATOR-ipv4 address=159.248.133.0/24

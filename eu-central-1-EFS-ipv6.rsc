@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 16:15:11 2026 UTC
+# Generated on Thu Dec 17 11:51:51 2026 UTC
 /ipv6 firewall address-list
 add list=eu-central-1-EFS-ipv6 address=2a05:d014:102e:7e00::/56
 add list=eu-central-1-EFS-ipv6 address=2a05:d014:11e2:dc00::/56

@@ -1,3 +1,3 @@
-# Generated on Wed Dec 16 16:15:11 2026 UTC
+# Generated on Thu Dec 17 11:51:51 2026 UTC
 /ip firewall address-list
 add list=af-south-1-AMAZON_CONNECT-ipv4 address=15.193.10.0/24
