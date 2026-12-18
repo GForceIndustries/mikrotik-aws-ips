@@ -1,4 +1,4 @@
-# Generated on Thu Dec 17 11:51:51 2026 UTC
+# Generated on Fri Dec 18 11:32:39 2026 UTC
 /ipv6 firewall address-list
 add list=us-west-1-EC2-ipv6 address=2605:b140:9800::/48
 add list=us-west-1-EC2-ipv6 address=2606:7b40:1a4f:8000::/60

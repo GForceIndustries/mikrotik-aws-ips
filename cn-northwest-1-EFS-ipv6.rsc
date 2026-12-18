@@ -1,4 +1,4 @@
-# Generated on Thu Dec 17 11:51:51 2026 UTC
+# Generated on Fri Dec 18 11:32:39 2026 UTC
 /ipv6 firewall address-list
 add list=cn-northwest-1-EFS-ipv6 address=2404:c2c0:8834:a400::/56
 add list=cn-northwest-1-EFS-ipv6 address=2404:c2c0:8b03:e600::/56

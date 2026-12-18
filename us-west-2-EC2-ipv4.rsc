@@ -1,4 +1,4 @@
-# Generated on Thu Dec 17 11:51:51 2026 UTC
+# Generated on Fri Dec 18 11:32:39 2026 UTC
 /ip firewall address-list
 add list=us-west-2-EC2-ipv4 address=139.56.16.0/23
 add list=us-west-2-EC2-ipv4 address=43.226.27.0/24
@@ -110,6 +110,7 @@ add list=us-west-2-EC2-ipv4 address=161.188.32.0/20
 add list=us-west-2-EC2-ipv4 address=155.146.144.0/20
 add list=us-west-2-EC2-ipv4 address=76.197.128.0/18
 add list=us-west-2-EC2-ipv4 address=18.34.48.0/20
+add list=us-west-2-EC2-ipv4 address=64.27.3.0/24
 add list=us-west-2-EC2-ipv4 address=15.181.16.0/20
 add list=us-west-2-EC2-ipv4 address=16.144.0.0/16
 add list=us-west-2-EC2-ipv4 address=3.2.106.0/24
@@ -122,6 +123,7 @@ add list=us-west-2-EC2-ipv4 address=216.244.0.0/24
 add list=us-west-2-EC2-ipv4 address=3.5.80.0/21
 add list=us-west-2-EC2-ipv4 address=64.113.192.0/22
 add list=us-west-2-EC2-ipv4 address=15.129.60.0/24
+add list=us-west-2-EC2-ipv4 address=64.27.10.0/24
 add list=us-west-2-EC2-ipv4 address=184.32.0.0/14
 add list=us-west-2-EC2-ipv4 address=1.178.9.0/24
 add list=us-west-2-EC2-ipv4 address=16.15.32.0/20

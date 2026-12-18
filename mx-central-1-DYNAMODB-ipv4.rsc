@@ -1,4 +1,4 @@
-# Generated on Thu Dec 17 11:51:51 2026 UTC
+# Generated on Fri Dec 18 11:32:39 2026 UTC
 /ip firewall address-list
 add list=mx-central-1-DYNAMODB-ipv4 address=35.71.125.0/24
 add list=mx-central-1-DYNAMODB-ipv4 address=13.248.76.0/24

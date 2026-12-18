@@ -1,4 +1,4 @@
-# Generated on Thu Dec 17 11:51:51 2026 UTC
+# Generated on Fri Dec 18 11:32:39 2026 UTC
 /ipv6 firewall address-list
 add list=cn-north-1-EFS-ipv6 address=2400:7fc0:833b:f400::/56
 add list=cn-north-1-EFS-ipv6 address=2400:7fc0:86dd:2300::/56
