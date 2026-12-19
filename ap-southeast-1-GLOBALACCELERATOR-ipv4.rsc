@@ -1,4 +1,4 @@
-# Generated on Fri Dec 18 11:32:39 2026 UTC
+# Generated on Sat Dec 19 10:56:57 2026 UTC
 /ip firewall address-list
 add list=ap-southeast-1-GLOBALACCELERATOR-ipv4 address=99.83.102.0/24
 add list=ap-southeast-1-GLOBALACCELERATOR-ipv4 address=99.82.173.0/24

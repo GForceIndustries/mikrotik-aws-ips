@@ -1,4 +1,4 @@
-# Generated on Fri Dec 18 11:32:39 2026 UTC
+# Generated on Sat Dec 19 10:56:57 2026 UTC
 /ip firewall address-list
 add list=cn-north-1-EFS-ipv4 address=43.196.168.0/25
 add list=cn-north-1-EFS-ipv4 address=43.196.172.0/22

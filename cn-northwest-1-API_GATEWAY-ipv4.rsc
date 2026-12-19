@@ -1,4 +1,4 @@
-# Generated on Fri Dec 18 11:32:39 2026 UTC
+# Generated on Sat Dec 19 10:56:57 2026 UTC
 /ip firewall address-list
 add list=cn-northwest-1-API_GATEWAY-ipv4 address=161.189.148.0/23
 add list=cn-northwest-1-API_GATEWAY-ipv4 address=52.82.127.0/24

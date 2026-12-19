@@ -1,8 +1,9 @@
-# Generated on Fri Dec 18 11:32:39 2026 UTC
+# Generated on Sat Dec 19 10:56:57 2026 UTC
 /ip firewall address-list
 add list=eusc-de-east-1-AMAZON-ipv4 address=51.0.31.0/24
 add list=eusc-de-east-1-AMAZON-ipv4 address=51.0.248.0/31
 add list=eusc-de-east-1-AMAZON-ipv4 address=35.71.94.0/24
+add list=eusc-de-east-1-AMAZON-ipv4 address=51.151.0.0/18
 add list=eusc-de-east-1-AMAZON-ipv4 address=51.0.16.0/21
 add list=eusc-de-east-1-AMAZON-ipv4 address=51.74.17.0/24
 add list=eusc-de-east-1-AMAZON-ipv4 address=51.74.16.0/24

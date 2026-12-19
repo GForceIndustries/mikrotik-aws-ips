@@ -1,4 +1,4 @@
-# Generated on Fri Dec 18 11:32:39 2026 UTC
+# Generated on Sat Dec 19 10:56:57 2026 UTC
 /ip firewall address-list
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.20/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.192.7/32
@@ -55,6 +55,7 @@ add list=us-south-1-AMAZON-ipv4 address=15.248.167.22/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.192.9/32
 add list=us-south-1-AMAZON-ipv4 address=1.179.103.0/24
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.26/31
+add list=us-south-1-AMAZON-ipv4 address=15.248.167.28/31
 add list=us-south-1-AMAZON-ipv4 address=15.177.108.0/24
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.4/32
 add list=us-south-1-AMAZON-ipv4 address=15.248.167.2/32
