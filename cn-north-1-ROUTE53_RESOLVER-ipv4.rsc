@@ -1,4 +1,4 @@
-# Generated on Sat Dec 19 10:56:57 2026 UTC
+# Generated on Sun Dec 20 11:02:24 2026 UTC
 /ip firewall address-list
 add list=cn-north-1-ROUTE53_RESOLVER-ipv4 address=140.179.36.16/29
 add list=cn-north-1-ROUTE53_RESOLVER-ipv4 address=140.179.36.32/27

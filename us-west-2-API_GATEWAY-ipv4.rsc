@@ -1,4 +1,4 @@
-# Generated on Sat Dec 19 10:56:57 2026 UTC
+# Generated on Sun Dec 20 11:02:24 2026 UTC
 /ip firewall address-list
 add list=us-west-2-API_GATEWAY-ipv4 address=18.246.176.0/24
 add list=us-west-2-API_GATEWAY-ipv4 address=18.246.178.0/23

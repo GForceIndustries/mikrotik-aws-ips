@@ -1,4 +1,4 @@
-# Generated on Sat Dec 19 10:56:57 2026 UTC
+# Generated on Sun Dec 20 11:02:24 2026 UTC
 /ip firewall address-list
 add list=us-west-2-ROUTE53_RESOLVER-ipv4 address=34.216.226.136/29
 add list=us-west-2-ROUTE53_RESOLVER-ipv4 address=34.216.226.144/28

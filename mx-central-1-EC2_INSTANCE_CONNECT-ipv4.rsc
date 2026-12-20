@@ -1,3 +1,3 @@
-# Generated on Sat Dec 19 10:56:57 2026 UTC
+# Generated on Sun Dec 20 11:02:24 2026 UTC
 /ip firewall address-list
 add list=mx-central-1-EC2_INSTANCE_CONNECT-ipv4 address=78.12.207.8/29

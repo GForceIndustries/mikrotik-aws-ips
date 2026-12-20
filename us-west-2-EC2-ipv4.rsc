@@ -1,4 +1,4 @@
-# Generated on Sat Dec 19 10:56:57 2026 UTC
+# Generated on Sun Dec 20 11:02:24 2026 UTC
 /ip firewall address-list
 add list=us-west-2-EC2-ipv4 address=139.56.16.0/23
 add list=us-west-2-EC2-ipv4 address=43.226.27.0/24

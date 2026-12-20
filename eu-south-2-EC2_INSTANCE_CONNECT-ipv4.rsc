@@ -1,3 +1,3 @@
-# Generated on Sat Dec 19 10:56:57 2026 UTC
+# Generated on Sun Dec 20 11:02:24 2026 UTC
 /ip firewall address-list
 add list=eu-south-2-EC2_INSTANCE_CONNECT-ipv4 address=18.101.90.48/29
