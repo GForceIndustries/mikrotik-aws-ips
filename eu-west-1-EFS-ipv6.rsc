@@ -1,4 +1,4 @@
-# Generated on Sun Dec 20 11:02:24 2026 UTC
+# Generated on Mon Dec 21 13:26:44 2026 UTC
 /ipv6 firewall address-list
 add list=eu-west-1-EFS-ipv6 address=2a05:d018:12e5:5a00::/56
 add list=eu-west-1-EFS-ipv6 address=2a05:d018:1505:aa00::/56

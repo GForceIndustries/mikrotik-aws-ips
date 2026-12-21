@@ -1,4 +1,4 @@
-# Generated on Sun Dec 20 11:02:24 2026 UTC
+# Generated on Mon Dec 21 13:26:44 2026 UTC
 /ip firewall address-list
 add list=eu-central-1-CLOUDFRONT-ipv4 address=18.192.142.0/23
 add list=eu-central-1-CLOUDFRONT-ipv4 address=18.199.68.0/22

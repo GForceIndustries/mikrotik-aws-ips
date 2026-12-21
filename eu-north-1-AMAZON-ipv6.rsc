@@ -1,4 +1,4 @@
-# Generated on Sun Dec 20 11:02:24 2026 UTC
+# Generated on Mon Dec 21 13:26:44 2026 UTC
 /ipv6 firewall address-list
 add list=eu-north-1-AMAZON-ipv6 address=2a05:d069:6000::/40
 add list=eu-north-1-AMAZON-ipv6 address=2a05:d040:6000::/40

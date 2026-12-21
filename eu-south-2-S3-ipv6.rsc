@@ -1,4 +1,4 @@
-# Generated on Sun Dec 20 11:02:24 2026 UTC
+# Generated on Mon Dec 21 13:26:44 2026 UTC
 /ipv6 firewall address-list
 add list=eu-south-2-S3-ipv6 address=2600:f0f0:6133::/48
 add list=eu-south-2-S3-ipv6 address=2a05:d030:1000::/40
