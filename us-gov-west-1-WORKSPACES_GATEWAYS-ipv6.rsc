@@ -1,4 +1,4 @@
-# Generated on Mon Dec 21 13:26:44 2026 UTC
+# Generated on Tue Dec 22 12:54:47 2026 UTC
 /ipv6 firewall address-list
 add list=us-gov-west-1-WORKSPACES_GATEWAYS-ipv6 address=2600:1f32:2000::/40
 add list=us-gov-west-1-WORKSPACES_GATEWAYS-ipv6 address=2600:1f22:28::/48

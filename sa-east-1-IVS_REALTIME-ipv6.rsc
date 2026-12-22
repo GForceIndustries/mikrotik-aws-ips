@@ -1,4 +1,4 @@
-# Generated on Mon Dec 21 13:26:44 2026 UTC
+# Generated on Tue Dec 22 12:54:47 2026 UTC
 /ipv6 firewall address-list
 add list=sa-east-1-IVS_REALTIME-ipv6 address=2600:f0f0:5523::/48
 add list=sa-east-1-IVS_REALTIME-ipv6 address=2600:f0f0:1118::/48
