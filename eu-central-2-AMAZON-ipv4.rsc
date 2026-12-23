@@ -1,4 +1,4 @@
-# Generated on Tue Dec 22 12:54:47 2026 UTC
+# Generated on Wed Dec 23 12:36:02 2026 UTC
 /ip firewall address-list
 add list=eu-central-2-AMAZON-ipv4 address=51.34.0.0/16
 add list=eu-central-2-AMAZON-ipv4 address=56.242.0.0/16

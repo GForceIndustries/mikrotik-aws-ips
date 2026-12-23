@@ -1,4 +1,4 @@
-# Generated on Tue Dec 22 12:54:47 2026 UTC
+# Generated on Wed Dec 23 12:36:02 2026 UTC
 /ipv6 firewall address-list
 add list=GLOBAL-S3-ipv6 address=2600:9000:a310::/48
 add list=GLOBAL-S3-ipv6 address=2600:9000:a211::/48

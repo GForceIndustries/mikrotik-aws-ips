@@ -1,4 +1,4 @@
-# Generated on Tue Dec 22 12:54:47 2026 UTC
+# Generated on Wed Dec 23 12:36:02 2026 UTC
 /ipv6 firewall address-list
 add list=ap-southeast-1-WORKSPACES_GATEWAYS-ipv6 address=2406:da32:8000::/40
 add list=ap-southeast-1-WORKSPACES_GATEWAYS-ipv6 address=2406:da28:28::/48
