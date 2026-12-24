@@ -1,4 +1,4 @@
-# Generated on Wed Dec 23 12:36:02 2026 UTC
+# Generated on Thu Dec 24 12:43:49 2026 UTC
 /ipv6 firewall address-list
 add list=il-central-1-EC2-ipv6 address=2a05:d05b:5000::/40
 add list=il-central-1-EC2-ipv6 address=2a05:d059:5000::/40

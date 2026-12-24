@@ -1,4 +1,4 @@
-# Generated on Wed Dec 23 12:36:02 2026 UTC
+# Generated on Thu Dec 24 12:43:49 2026 UTC
 /ip firewall address-list
 add list=ca-central-1-EC2-ipv4 address=3.2.108.0/24
 add list=ca-central-1-EC2-ipv4 address=15.129.72.0/23

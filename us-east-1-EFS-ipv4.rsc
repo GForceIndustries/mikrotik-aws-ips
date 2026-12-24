@@ -1,4 +1,4 @@
-# Generated on Wed Dec 23 12:36:02 2026 UTC
+# Generated on Thu Dec 24 12:43:49 2026 UTC
 /ip firewall address-list
 add list=us-east-1-EFS-ipv4 address=100.59.224.0/25
 add list=us-east-1-EFS-ipv4 address=100.62.24.0/22
@@ -18,3 +18,4 @@ add list=us-east-1-EFS-ipv4 address=32.202.228.0/22
 add list=us-east-1-EFS-ipv4 address=32.202.232.0/23
 add list=us-east-1-EFS-ipv4 address=32.202.234.0/23
 add list=us-east-1-EFS-ipv4 address=32.203.38.0/23
+add list=us-east-1-EFS-ipv4 address=32.203.40.0/23

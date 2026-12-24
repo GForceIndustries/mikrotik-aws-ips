@@ -1,4 +1,4 @@
-# Generated on Wed Dec 23 12:36:02 2026 UTC
+# Generated on Thu Dec 24 12:43:49 2026 UTC
 /ip firewall address-list
 add list=GLOBAL-AMAZON-ipv4 address=23.228.249.0/24
 add list=GLOBAL-AMAZON-ipv4 address=120.52.22.96/27
@@ -8,6 +8,7 @@ add list=GLOBAL-AMAZON-ipv4 address=205.251.249.0/24
 add list=GLOBAL-AMAZON-ipv4 address=15.197.34.0/23
 add list=GLOBAL-AMAZON-ipv4 address=15.197.36.0/22
 add list=GLOBAL-AMAZON-ipv4 address=40.168.227.0/24
+add list=GLOBAL-AMAZON-ipv4 address=103.14.5.0/24
 add list=GLOBAL-AMAZON-ipv4 address=180.163.57.128/26
 add list=GLOBAL-AMAZON-ipv4 address=66.182.96.0/20
 add list=GLOBAL-AMAZON-ipv4 address=99.181.64.0/18
@@ -22,6 +23,7 @@ add list=GLOBAL-AMAZON-ipv4 address=54.192.0.0/16
 add list=GLOBAL-AMAZON-ipv4 address=15.197.32.0/23
 add list=GLOBAL-AMAZON-ipv4 address=204.246.173.0/24
 add list=GLOBAL-AMAZON-ipv4 address=80.126.15.0/24
+add list=GLOBAL-AMAZON-ipv4 address=103.14.4.0/24
 add list=GLOBAL-AMAZON-ipv4 address=205.251.200.0/23
 add list=GLOBAL-AMAZON-ipv4 address=23.228.244.0/24
 add list=GLOBAL-AMAZON-ipv4 address=15.197.0.0/23

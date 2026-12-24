@@ -1,10 +1,12 @@
-# Generated on Wed Dec 23 12:36:02 2026 UTC
+# Generated on Thu Dec 24 12:43:49 2026 UTC
 /ip firewall address-list
 add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=15.197.34.0/23
 add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=15.197.36.0/22
+add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=103.14.5.0/24
 add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=66.182.96.0/20
 add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=15.197.64.0/19
 add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=15.197.32.0/23
+add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=103.14.4.0/24
 add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=15.197.0.0/23
 add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=15.197.16.0/23
 add list=GLOBAL-GLOBALACCELERATOR-ipv4 address=54.230.192.0/21
