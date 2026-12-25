@@ -1,4 +1,4 @@
-# Generated on Thu Dec 24 12:43:49 2026 UTC
+# Generated on Fri Dec 25 12:31:19 2026 UTC
 /ipv6 firewall address-list
 add list=eusc-de-east-1-CLOUDFRONT_ORIGIN_FACING-ipv6 address=2001:3fc6:4::/48
 add list=eusc-de-east-1-CLOUDFRONT_ORIGIN_FACING-ipv6 address=2001:3fc6:5::/48

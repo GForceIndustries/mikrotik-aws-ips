@@ -1,4 +1,4 @@
-# Generated on Thu Dec 24 12:43:49 2026 UTC
+# Generated on Fri Dec 25 12:31:19 2026 UTC
 /ip firewall address-list
 add list=ca-central-1-AMAZON-ipv4 address=3.2.108.0/24
 add list=ca-central-1-AMAZON-ipv4 address=15.230.110.0/24

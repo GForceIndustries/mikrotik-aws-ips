@@ -1,4 +1,4 @@
-# Generated on Thu Dec 24 12:43:49 2026 UTC
+# Generated on Fri Dec 25 12:31:19 2026 UTC
 /ip firewall address-list
 add list=ap-east-1-AMAZON-ipv4 address=216.244.32.0/22
 add list=ap-east-1-AMAZON-ipv4 address=18.99.176.0/20
