@@ -1,4 +1,4 @@
-# Generated on Fri Dec 25 12:31:19 2026 UTC
+# Generated on Sat Dec 26 11:51:52 2026 UTC
 /ip firewall address-list
 add list=cn-north-1-ROUTE53-ipv4 address=54.222.32.0/22
 add list=cn-north-1-ROUTE53-ipv4 address=54.222.36.0/22

@@ -1,4 +1,4 @@
-# Generated on Fri Dec 25 12:31:19 2026 UTC
+# Generated on Sat Dec 26 11:51:52 2026 UTC
 /ip firewall address-list
 add list=sa-east-1-ROUTE53_HEALTHCHECKS-ipv4 address=177.71.207.128/26
 add list=sa-east-1-ROUTE53_HEALTHCHECKS-ipv4 address=54.232.40.64/26

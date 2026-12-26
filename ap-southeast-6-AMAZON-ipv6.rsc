@@ -1,4 +1,4 @@
-# Generated on Fri Dec 25 12:31:19 2026 UTC
+# Generated on Sat Dec 26 11:51:52 2026 UTC
 /ipv6 firewall address-list
 add list=ap-southeast-6-AMAZON-ipv6 address=2406:da32:2800::/40
 add list=ap-southeast-6-AMAZON-ipv6 address=2406:daeb:2800::/40

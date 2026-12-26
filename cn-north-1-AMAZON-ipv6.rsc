@@ -1,4 +1,4 @@
-# Generated on Fri Dec 25 12:31:19 2026 UTC
+# Generated on Sat Dec 26 11:51:52 2026 UTC
 /ipv6 firewall address-list
 add list=cn-north-1-AMAZON-ipv6 address=2400:7fc0:2f00::/40
 add list=cn-north-1-AMAZON-ipv6 address=240f:80fa:8000::/40

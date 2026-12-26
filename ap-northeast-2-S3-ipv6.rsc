@@ -1,4 +1,4 @@
-# Generated on Fri Dec 25 12:31:19 2026 UTC
+# Generated on Sat Dec 26 11:51:52 2026 UTC
 /ipv6 firewall address-list
 add list=ap-northeast-2-S3-ipv6 address=2406:daf0:2000::/40
 add list=ap-northeast-2-S3-ipv6 address=2406:dafa:2000::/40

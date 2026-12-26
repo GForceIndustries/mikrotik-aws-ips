@@ -1,4 +1,4 @@
-# Generated on Fri Dec 25 12:31:19 2026 UTC
+# Generated on Sat Dec 26 11:51:52 2026 UTC
 /ipv6 firewall address-list
 add list=us-east-1-AURORA_DSQL-ipv6 address=2600:1f10:4040:3800::/56
 add list=us-east-1-AURORA_DSQL-ipv6 address=2600:1f18:692c:300::/56
