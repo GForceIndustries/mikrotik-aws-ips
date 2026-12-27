@@ -1,4 +1,4 @@
-# Generated on Sat Dec 26 11:51:52 2026 UTC
+# Generated on Sun Dec 27 11:58:49 2026 UTC
 /ipv6 firewall address-list
 add list=me-central-1-IVS_REALTIME-ipv6 address=2600:f0f0:5530::/48
 add list=me-central-1-IVS_REALTIME-ipv6 address=2600:f0f0:5531::/48

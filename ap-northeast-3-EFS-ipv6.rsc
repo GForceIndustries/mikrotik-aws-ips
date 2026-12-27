@@ -1,3 +1,3 @@
-# Generated on Sat Dec 26 11:51:52 2026 UTC
+# Generated on Sun Dec 27 11:58:49 2026 UTC
 /ipv6 firewall address-list
 add list=ap-northeast-3-EFS-ipv6 address=2406:da16:61b:6500::/56
