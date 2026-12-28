@@ -1,4 +1,4 @@
-# Generated on Sun Dec 27 11:58:49 2026 UTC
+# Generated on Mon Dec 28 14:44:19 2026 UTC
 /ipv6 firewall address-list
 add list=eu-central-1-IVS_REALTIME-ipv6 address=2600:f0f0:110f::/48
 add list=eu-central-1-IVS_REALTIME-ipv6 address=2600:f0f0:e18::/48

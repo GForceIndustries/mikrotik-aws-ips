@@ -1,4 +1,4 @@
-# Generated on Sun Dec 27 11:58:49 2026 UTC
+# Generated on Mon Dec 28 14:44:19 2026 UTC
 /ip firewall address-list
 add list=cn-northwest-1-DYNAMODB-ipv4 address=52.82.187.0/24
 add list=cn-northwest-1-DYNAMODB-ipv4 address=43.193.64.0/24

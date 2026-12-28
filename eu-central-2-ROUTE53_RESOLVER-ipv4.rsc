@@ -1,4 +1,4 @@
-# Generated on Sun Dec 27 11:58:49 2026 UTC
+# Generated on Mon Dec 28 14:44:19 2026 UTC
 /ip firewall address-list
 add list=eu-central-2-ROUTE53_RESOLVER-ipv4 address=16.62.54.0/26
 add list=eu-central-2-ROUTE53_RESOLVER-ipv4 address=16.62.54.64/26

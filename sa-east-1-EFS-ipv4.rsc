@@ -1,3 +1,3 @@
-# Generated on Sun Dec 27 11:58:49 2026 UTC
+# Generated on Mon Dec 28 14:44:19 2026 UTC
 /ip firewall address-list
 add list=sa-east-1-EFS-ipv4 address=54.20.104.0/22

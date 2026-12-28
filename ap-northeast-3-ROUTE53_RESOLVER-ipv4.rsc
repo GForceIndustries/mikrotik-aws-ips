@@ -1,4 +1,4 @@
-# Generated on Sun Dec 27 11:58:49 2026 UTC
+# Generated on Mon Dec 28 14:44:19 2026 UTC
 /ip firewall address-list
 add list=ap-northeast-3-ROUTE53_RESOLVER-ipv4 address=13.208.131.0/29
 add list=ap-northeast-3-ROUTE53_RESOLVER-ipv4 address=13.208.131.128/27

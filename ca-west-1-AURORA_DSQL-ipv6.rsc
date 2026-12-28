@@ -1,3 +1,3 @@
-# Generated on Sun Dec 27 11:58:49 2026 UTC
+# Generated on Mon Dec 28 14:44:19 2026 UTC
 /ipv6 firewall address-list
 add list=ca-west-1-AURORA_DSQL-ipv6 address=2600:1f1a:4040:b100::/56

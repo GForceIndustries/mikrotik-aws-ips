@@ -1,3 +1,3 @@
-# Generated on Sun Dec 27 11:58:49 2026 UTC
+# Generated on Mon Dec 28 14:44:19 2026 UTC
 /ipv6 firewall address-list
 add list=ap-northeast-2-CLOUDFRONT_ORIGIN_FACING-ipv6 address=2406:da12:4b:c200::/56
