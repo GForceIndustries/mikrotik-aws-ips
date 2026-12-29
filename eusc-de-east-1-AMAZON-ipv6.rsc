@@ -1,4 +1,4 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ipv6 firewall address-list
 add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc1:4000::/36
 add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc7:1800::/40
@@ -7,6 +7,8 @@ add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc3:2800::/40
 add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc6:1::/48
 add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc4:800::/40
 add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc1:6000::/36
+add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc7:f600::/40
+add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc7:f200::/40
 add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc7:5800::/40
 add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc7:9800::/40
 add list=eusc-de-east-1-AMAZON-ipv6 address=2001:3fc7:f400::/40

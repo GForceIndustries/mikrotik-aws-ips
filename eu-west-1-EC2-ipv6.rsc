@@ -1,4 +1,4 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ipv6 firewall address-list
 add list=eu-west-1-EC2-ipv6 address=2600:f0f0:1:1a00::/56
 add list=eu-west-1-EC2-ipv6 address=2600:f0f0:c138::/48

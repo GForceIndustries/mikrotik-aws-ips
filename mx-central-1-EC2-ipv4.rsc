@@ -1,4 +1,4 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ip firewall address-list
 add list=mx-central-1-EC2-ipv4 address=136.18.152.0/21
 add list=mx-central-1-EC2-ipv4 address=52.94.250.96/28

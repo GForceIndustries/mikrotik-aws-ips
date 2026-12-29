@@ -1,4 +1,4 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ip firewall address-list
 add list=cn-northwest-1-WORKSPACES_GATEWAYS-ipv4 address=43.192.144.0/22
 add list=cn-northwest-1-WORKSPACES_GATEWAYS-ipv4 address=52.83.58.0/24

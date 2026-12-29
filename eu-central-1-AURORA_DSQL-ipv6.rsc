@@ -1,3 +1,3 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ipv6 firewall address-list
 add list=eu-central-1-AURORA_DSQL-ipv6 address=2a05:d014:15a0:7500::/56

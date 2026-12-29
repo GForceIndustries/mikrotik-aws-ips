@@ -1,4 +1,4 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ip firewall address-list
 add list=eu-south-2-EC2-ipv4 address=18.96.192.0/19
 add list=eu-south-2-EC2-ipv4 address=99.77.55.49/32
@@ -35,6 +35,7 @@ add list=eu-south-2-EC2-ipv4 address=99.77.55.0/32
 add list=eu-south-2-EC2-ipv4 address=99.77.55.2/32
 add list=eu-south-2-EC2-ipv4 address=15.177.97.0/24
 add list=eu-south-2-EC2-ipv4 address=99.77.55.253/32
+add list=eu-south-2-EC2-ipv4 address=16.214.64.0/22
 add list=eu-south-2-EC2-ipv4 address=89.60.0.0/15
 add list=eu-south-2-EC2-ipv4 address=35.42.0.0/16
 add list=eu-south-2-EC2-ipv4 address=52.94.249.240/28

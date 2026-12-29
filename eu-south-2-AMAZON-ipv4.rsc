@@ -1,4 +1,4 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ip firewall address-list
 add list=eu-south-2-AMAZON-ipv4 address=18.96.192.0/19
 add list=eu-south-2-AMAZON-ipv4 address=150.222.50.32/27
@@ -15,6 +15,7 @@ add list=eu-south-2-AMAZON-ipv4 address=15.217.0.0/16
 add list=eu-south-2-AMAZON-ipv4 address=35.43.0.0/16
 add list=eu-south-2-AMAZON-ipv4 address=15.193.148.0/22
 add list=eu-south-2-AMAZON-ipv4 address=15.177.97.0/24
+add list=eu-south-2-AMAZON-ipv4 address=16.214.64.0/22
 add list=eu-south-2-AMAZON-ipv4 address=52.95.138.0/24
 add list=eu-south-2-AMAZON-ipv4 address=104.255.58.43/32
 add list=eu-south-2-AMAZON-ipv4 address=89.60.0.0/15

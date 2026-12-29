@@ -1,4 +1,4 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ip firewall address-list
 add list=eu-central-1-EC2-ipv4 address=35.50.192.0/24
 add list=eu-central-1-EC2-ipv4 address=18.96.32.0/19
@@ -56,6 +56,7 @@ add list=eu-central-1-EC2-ipv4 address=40.163.5.0/24
 add list=eu-central-1-EC2-ipv4 address=99.150.16.0/21
 add list=eu-central-1-EC2-ipv4 address=3.120.0.0/14
 add list=eu-central-1-EC2-ipv4 address=18.198.0.0/15
+add list=eu-central-1-EC2-ipv4 address=16.214.60.0/22
 add list=eu-central-1-EC2-ipv4 address=52.94.248.112/28
 add list=eu-central-1-EC2-ipv4 address=3.2.70.0/24
 add list=eu-central-1-EC2-ipv4 address=13.160.0.0/16

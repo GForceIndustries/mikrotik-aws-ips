@@ -1,3 +1,3 @@
-# Generated on Mon Dec 28 14:44:19 2026 UTC
+# Generated on Tue Dec 29 13:51:41 2026 UTC
 /ip firewall address-list
 add list=cn-north-1-EC2_INSTANCE_CONNECT-ipv4 address=43.196.20.40/29
