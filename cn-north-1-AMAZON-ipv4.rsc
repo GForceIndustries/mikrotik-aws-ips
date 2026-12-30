@@ -1,4 +1,4 @@
-# Generated on Tue Dec 29 13:51:41 2026 UTC
+# Generated on Wed Dec 30 13:03:52 2026 UTC
 /ip firewall address-list
 add list=cn-north-1-AMAZON-ipv4 address=54.222.88.0/24
 add list=cn-north-1-AMAZON-ipv4 address=54.222.64.0/24

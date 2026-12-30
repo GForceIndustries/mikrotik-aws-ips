@@ -1,4 +1,4 @@
-# Generated on Tue Dec 29 13:51:41 2026 UTC
+# Generated on Wed Dec 30 13:03:52 2026 UTC
 /ip firewall address-list
 add list=us-east-2-AMAZON-ipv4 address=3.2.105.0/24
 add list=us-east-2-AMAZON-ipv4 address=15.230.39.60/31

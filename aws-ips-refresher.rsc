@@ -1,4 +1,4 @@
-# Generated on Tue Dec 29 13:51:41 2026 UTC
+# Generated on Wed Dec 30 13:03:52 2026 UTC
 file remove [find name~"^aws.*ipv..rsc"]
 /system script
 remove [find name="aws-ips-refresher"]
@@ -678,6 +678,7 @@ add dont-require-permissions=yes name=aws-ips-refresher owner=admin policy=ftp,r
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/us-gov-west-1-AMAZON-ipv6.rsc\" mode=https dst-path=us-gov-west-1-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ap-northeast-1-AMAZON-ipv6.rsc\" mode=https dst-path=ap-northeast-1-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/GLOBAL-AMAZON-ipv6.rsc\" mode=https dst-path=GLOBAL-AMAZON-ipv6.rsc;\r\
+    \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ca-central-1-AMAZON-ipv6.rsc\" mode=https dst-path=ca-central-1-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/eu-west-2-AMAZON-ipv6.rsc\" mode=https dst-path=eu-west-2-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/eu-south-1-AMAZON-ipv6.rsc\" mode=https dst-path=eu-south-1-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ap-east-2-AMAZON-ipv6.rsc\" mode=https dst-path=ap-east-2-AMAZON-ipv6.rsc;\r\
@@ -693,7 +694,6 @@ add dont-require-permissions=yes name=aws-ips-refresher owner=admin policy=ftp,r
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/eu-west-3-AMAZON-ipv6.rsc\" mode=https dst-path=eu-west-3-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/eu-north-1-AMAZON-ipv6.rsc\" mode=https dst-path=eu-north-1-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/af-south-1-AMAZON-ipv6.rsc\" mode=https dst-path=af-south-1-AMAZON-ipv6.rsc;\r\
-    \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ca-central-1-AMAZON-ipv6.rsc\" mode=https dst-path=ca-central-1-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/us-west-2-AMAZON-ipv6.rsc\" mode=https dst-path=us-west-2-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/us-east-2-AMAZON-ipv6.rsc\" mode=https dst-path=us-east-2-AMAZON-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ap-southeast-3-AMAZON-ipv6.rsc\" mode=https dst-path=ap-southeast-3-AMAZON-ipv6.rsc;\r\
@@ -817,6 +817,7 @@ add dont-require-permissions=yes name=aws-ips-refresher owner=admin policy=ftp,r
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/us-gov-west-1-EC2-ipv6.rsc\" mode=https dst-path=us-gov-west-1-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ap-northeast-1-EC2-ipv6.rsc\" mode=https dst-path=ap-northeast-1-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/GLOBAL-EC2-ipv6.rsc\" mode=https dst-path=GLOBAL-EC2-ipv6.rsc;\r\
+    \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ca-central-1-EC2-ipv6.rsc\" mode=https dst-path=ca-central-1-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/eu-west-2-EC2-ipv6.rsc\" mode=https dst-path=eu-west-2-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ap-east-2-EC2-ipv6.rsc\" mode=https dst-path=ap-east-2-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ca-west-1-EC2-ipv6.rsc\" mode=https dst-path=ca-west-1-EC2-ipv6.rsc;\r\
@@ -831,7 +832,6 @@ add dont-require-permissions=yes name=aws-ips-refresher owner=admin policy=ftp,r
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/eu-west-3-EC2-ipv6.rsc\" mode=https dst-path=eu-west-3-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/eu-north-1-EC2-ipv6.rsc\" mode=https dst-path=eu-north-1-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/af-south-1-EC2-ipv6.rsc\" mode=https dst-path=af-south-1-EC2-ipv6.rsc;\r\
-    \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ca-central-1-EC2-ipv6.rsc\" mode=https dst-path=ca-central-1-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/ap-southeast-1-EC2-ipv6.rsc\" mode=https dst-path=ap-southeast-1-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/us-west-2-EC2-ipv6.rsc\" mode=https dst-path=us-west-2-EC2-ipv6.rsc;\r\
     \n/tool fetch url=\"https://raw.githubusercontent.com/GForceIndustries/mikrotik-aws-ips/refs/heads/main/us-east-2-EC2-ipv6.rsc\" mode=https dst-path=us-east-2-EC2-ipv6.rsc;\r\
@@ -1709,6 +1709,7 @@ add dont-require-permissions=yes name=aws-ips-refresher owner=admin policy=ftp,r
     \n/import file-name=us-gov-west-1-AMAZON-ipv6.rsc;\r\
     \n/import file-name=ap-northeast-1-AMAZON-ipv6.rsc;\r\
     \n/import file-name=GLOBAL-AMAZON-ipv6.rsc;\r\
+    \n/import file-name=ca-central-1-AMAZON-ipv6.rsc;\r\
     \n/import file-name=eu-west-2-AMAZON-ipv6.rsc;\r\
     \n/import file-name=eu-south-1-AMAZON-ipv6.rsc;\r\
     \n/import file-name=ap-east-2-AMAZON-ipv6.rsc;\r\
@@ -1724,7 +1725,6 @@ add dont-require-permissions=yes name=aws-ips-refresher owner=admin policy=ftp,r
     \n/import file-name=eu-west-3-AMAZON-ipv6.rsc;\r\
     \n/import file-name=eu-north-1-AMAZON-ipv6.rsc;\r\
     \n/import file-name=af-south-1-AMAZON-ipv6.rsc;\r\
-    \n/import file-name=ca-central-1-AMAZON-ipv6.rsc;\r\
     \n/import file-name=us-west-2-AMAZON-ipv6.rsc;\r\
     \n/import file-name=us-east-2-AMAZON-ipv6.rsc;\r\
     \n/import file-name=ap-southeast-3-AMAZON-ipv6.rsc;\r\
@@ -1848,6 +1848,7 @@ add dont-require-permissions=yes name=aws-ips-refresher owner=admin policy=ftp,r
     \n/import file-name=us-gov-west-1-EC2-ipv6.rsc;\r\
     \n/import file-name=ap-northeast-1-EC2-ipv6.rsc;\r\
     \n/import file-name=GLOBAL-EC2-ipv6.rsc;\r\
+    \n/import file-name=ca-central-1-EC2-ipv6.rsc;\r\
     \n/import file-name=eu-west-2-EC2-ipv6.rsc;\r\
     \n/import file-name=ap-east-2-EC2-ipv6.rsc;\r\
     \n/import file-name=ca-west-1-EC2-ipv6.rsc;\r\
@@ -1862,7 +1863,6 @@ add dont-require-permissions=yes name=aws-ips-refresher owner=admin policy=ftp,r
     \n/import file-name=eu-west-3-EC2-ipv6.rsc;\r\
     \n/import file-name=eu-north-1-EC2-ipv6.rsc;\r\
     \n/import file-name=af-south-1-EC2-ipv6.rsc;\r\
-    \n/import file-name=ca-central-1-EC2-ipv6.rsc;\r\
     \n/import file-name=ap-southeast-1-EC2-ipv6.rsc;\r\
     \n/import file-name=us-west-2-EC2-ipv6.rsc;\r\
     \n/import file-name=us-east-2-EC2-ipv6.rsc;\r\

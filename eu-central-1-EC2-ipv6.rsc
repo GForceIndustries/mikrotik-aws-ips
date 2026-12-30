@@ -1,4 +1,4 @@
-# Generated on Tue Dec 29 13:51:41 2026 UTC
+# Generated on Wed Dec 30 13:03:52 2026 UTC
 /ipv6 firewall address-list
 add list=eu-central-1-EC2-ipv6 address=2a05:d05b:b000::/40
 add list=eu-central-1-EC2-ipv6 address=2a05:d024:8000::/36
@@ -104,6 +104,7 @@ add list=eu-central-1-EC2-ipv6 address=2a05:d07d:b000::/40
 add list=eu-central-1-EC2-ipv6 address=2606:7b40:1b0c:300::/56
 add list=eu-central-1-EC2-ipv6 address=2600:f0fb:ca02::/52
 add list=eu-central-1-EC2-ipv6 address=2a05:d073:b000::/40
+add list=eu-central-1-EC2-ipv6 address=2606:7b40:1a4c:320::/60
 add list=eu-central-1-EC2-ipv6 address=2a05:d069:4000::/40
 add list=eu-central-1-EC2-ipv6 address=2a05:d040:b000::/40
 add list=eu-central-1-EC2-ipv6 address=2600:f0f0:c13b::/48
@@ -135,6 +136,7 @@ add list=eu-central-1-EC2-ipv6 address=2a05:d02d::/36
 add list=eu-central-1-EC2-ipv6 address=2606:7b40:1a2c::/60
 add list=eu-central-1-EC2-ipv6 address=2600:f0f2:7018::/48
 add list=eu-central-1-EC2-ipv6 address=2600:f0f0:e19::/48
+add list=eu-central-1-EC2-ipv6 address=2606:7b40:1a4c:200::/60
 add list=eu-central-1-EC2-ipv6 address=2600:f0f0:5526::/48
 add list=eu-central-1-EC2-ipv6 address=2a05:d03a:b000::/40
 add list=eu-central-1-EC2-ipv6 address=2a05:d01f::/36
