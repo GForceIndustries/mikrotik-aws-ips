@@ -1,4 +1,4 @@
-# Generated on Wed Dec 30 13:03:52 2026 UTC
+# Generated on Thu Dec 31 13:23:57 2026 UTC
 /ip firewall address-list
 add list=eu-west-1-AMAZON-ipv4 address=3.4.12.4/32
 add list=eu-west-1-AMAZON-ipv4 address=99.87.32.0/22
@@ -205,6 +205,7 @@ add list=eu-west-1-AMAZON-ipv4 address=54.239.115.0/25
 add list=eu-west-1-AMAZON-ipv4 address=15.230.182.0/24
 add list=eu-west-1-AMAZON-ipv4 address=52.92.0.0/17
 add list=eu-west-1-AMAZON-ipv4 address=52.93.127.202/32
+add list=eu-west-1-AMAZON-ipv4 address=69.107.13.232/29
 add list=eu-west-1-AMAZON-ipv4 address=150.222.168.33/32
 add list=eu-west-1-AMAZON-ipv4 address=16.189.0.0/16
 add list=eu-west-1-AMAZON-ipv4 address=54.194.0.0/15
@@ -261,6 +262,7 @@ add list=eu-west-1-AMAZON-ipv4 address=52.93.93.0/24
 add list=eu-west-1-AMAZON-ipv4 address=54.72.0.0/15
 add list=eu-west-1-AMAZON-ipv4 address=3.2.57.0/24
 add list=eu-west-1-AMAZON-ipv4 address=150.222.107.0/24
+add list=eu-west-1-AMAZON-ipv4 address=69.107.13.224/29
 add list=eu-west-1-AMAZON-ipv4 address=15.230.150.0/23
 add list=eu-west-1-AMAZON-ipv4 address=52.93.49.0/24
 add list=eu-west-1-AMAZON-ipv4 address=176.34.128.0/17
