@@ -1,4 +1,4 @@
-# Generated on Thu Dec 31 13:23:57 2026 UTC
+# Generated on Fri Jan  1 13:53:38 2027 UTC
 /ip firewall address-list
 add list=cn-northwest-1-EC2-ipv4 address=52.82.169.0/28
 add list=cn-northwest-1-EC2-ipv4 address=43.193.0.0/18

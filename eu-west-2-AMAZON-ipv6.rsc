@@ -1,4 +1,4 @@
-# Generated on Thu Dec 31 13:23:57 2026 UTC
+# Generated on Fri Jan  1 13:53:38 2027 UTC
 /ipv6 firewall address-list
 add list=eu-west-2-AMAZON-ipv6 address=2a05:d06a:c000::/40
 add list=eu-west-2-AMAZON-ipv6 address=2a05:d07a:c000::/40

@@ -1,4 +1,4 @@
-# Generated on Thu Dec 31 13:23:57 2026 UTC
+# Generated on Fri Jan  1 13:53:38 2027 UTC
 /ip firewall address-list
 add list=us-west-1-CLOUD9-ipv4 address=13.52.232.224/27
 add list=us-west-1-CLOUD9-ipv4 address=18.144.158.0/27

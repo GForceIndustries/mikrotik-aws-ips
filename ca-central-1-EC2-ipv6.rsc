@@ -1,4 +1,4 @@
-# Generated on Thu Dec 31 13:23:57 2026 UTC
+# Generated on Fri Jan  1 13:53:38 2027 UTC
 /ipv6 firewall address-list
 add list=ca-central-1-EC2-ipv6 address=2606:7b40:1a4e:320::/60
 add list=ca-central-1-EC2-ipv6 address=2600:1fef:e200::/40
