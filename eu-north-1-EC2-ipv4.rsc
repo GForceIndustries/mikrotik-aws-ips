@@ -1,4 +1,4 @@
-# Generated on Fri Jan  1 13:53:38 2027 UTC
+# Generated on Sat Jan  2 12:33:29 2027 UTC
 /ip firewall address-list
 add list=eu-north-1-EC2-ipv4 address=96.0.32.0/22
 add list=eu-north-1-EC2-ipv4 address=15.220.168.0/21

@@ -1,4 +1,4 @@
-# Generated on Fri Jan  1 13:53:38 2027 UTC
+# Generated on Sat Jan  2 12:33:29 2027 UTC
 /ip firewall address-list
 add list=eu-central-1-EFS-ipv4 address=63.187.12.0/22
 add list=eu-central-1-EFS-ipv4 address=63.187.16.0/22

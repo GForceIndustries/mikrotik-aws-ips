@@ -1,4 +1,4 @@
-# Generated on Fri Jan  1 13:53:38 2027 UTC
+# Generated on Sat Jan  2 12:33:29 2027 UTC
 /ipv6 firewall address-list
 add list=eu-south-1-EC2-ipv6 address=2600:f0f3:f010:2100::/56
 add list=eu-south-1-EC2-ipv6 address=2a05:d000:a000::/40
